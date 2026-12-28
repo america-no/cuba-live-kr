@@ -1,0 +1,54 @@
+{
+ "sources": {
+  "aljazeera": {
+   "enabled": true,
+   "urls": [
+    "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+   ],
+   "discover": {
+    "listing_url": "https://www.aljazeera.com/where/cuba/",
+    "slug_keyword": "cuba",
+    "max_age_days": 2
+   }
+  },
+  "cubadebate": {
+   "enabled": true,
+   "urls": [
+    "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+   ],
+   "utc_offset_hours": -4
+  },
+  "rt": {
+   "enabled": true,
+   "urls": [
+    "https://rt-english.com/news/650650-us-strike-cuba-trump/"
+   ]
+  }
+ },
+ "providers": [
+  {
+   "kind": "gemini",
+   "model": "auto:pro",
+   "key_env": "GEMINI_API_KEY",
+   "timeout": 150
+  },
+  {
+   "kind": "gemini",
+   "model": "auto:flash",
+   "key_env": "GEMINI_API_KEY",
+   "timeout": 150
+  },
+  {
+   "kind": "gemini",
+   "model": "auto:flash-lite",
+   "key_env": "GEMINI_API_KEY",
+   "timeout": 90,
+   "min_pending_minutes": 30
+  }
+ ],
+ "batch_size": 3,
+ "max_new_per_run": 30,
+ "max_entry_age_hours": 36,
+ "max_failures_per_entry": 5,
+ "time_budget_seconds": 600
+}
