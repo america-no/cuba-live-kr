@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T05:18:53+09:00",
+ "updated": "2026-12-29T05:43:42+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -157,6 +157,42 @@ window.NEWS_DATA = {
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1524",
    "id": "cd:2036684",
    "ts": "2026-12-29T04:24:36+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:20",
+   "title_es": "AJ: Havana residents caught in fear and uncertainty after US air strikes",
+   "title_ko": "AJ: 미국 공습 후 공포와 불확실성에 갇힌 아바나 주민들",
+   "body_ko": "미국 군용기들의 쿠바 공격 소식이 전 세계로 급격히 퍼져나갔으나 쿠바 현지 대다수 주민은 상황을 파악하지 못했다고 AJ가 전했다. 해외에 머무는 한 망명자는 한밤중에 아바나에 있는 가족을 깨워 불과 수십 킬로미터 떨어진 곳에서 일어난 일을 직접 전해야 했다고 회고했다. 쿠바 정부는 날이 밝을 때까지 명확한 공식 정보나 행동 지침을 일절 제공하지 않았으며, 주민들은 몇 시간 동안 집 안에 갇힌 채 불안에 떨며 뜬소문이나 먼 메아리에 귀를 기울여야 했다고 전했다. (AJ 라이브블로그, 19:20:00 UTC)",
+   "tag": "현장",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285690",
+   "id": "aj:5285690",
+   "ts": "2026-12-29T04:20:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:18",
+   "title_es": "Reafirman pinareños su vocación de paz ante ataque de Estados Unidos",
+   "title_ko": "피나르델리오 주민들, 미국 공격 규탄하며 평화 수호 의지 다져",
+   "body_ko": "야밀레트 라모스 코르데로 쿠바 공산당 제1서기는 이번 금요일 '우리는 전쟁을 원치 않는 평화의 인민'이라고 강조했다. 이어 이날 오후 피나르델리오시 독립공원을 비롯한 여러 지자체에서 수백 명의 피나르델리오 주민들이 모여 이러한 입장을 다시 한번 확인했다고 전했다. (쿠바 현지 12월 28일 15:18)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1518",
+   "id": "cd:2036682",
+   "ts": "2026-12-29T04:18:55+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "04:15",
+   "title_es": "Más de 60 ciudades de Estados Unidos se movilizan contra la agresión militar a Cuba",
+   "title_ko": "미국 60여 개 도시서 대쿠바 군사 공격 규탄 시위 열려",
+   "body_ko": "미국의 사회·정치·평화 단체들이 도널드 트럼프 대통령이 명령한 쿠바 군사 공격을 규탄하기 위해 12월 28일 ‘쿠바와의 전쟁 반대!’를 구호로 내걸고 긴급 항의 시위를 소집했다. 이번 행동에는 이날 오후 6시 백악관 앞 집회가 포함되며, 코드핑크(CODEPINK), 평화를 위한 목회자들(Pastores por la Paz), 쿠바를 위한 쿠바계 미국인들, 앤서(ANSWER) 연합, 더피플스포럼, 사회주의해방당(PSL) 등이 참여 단체로 이름을 올렸다. 성명에 따르면 디이코노미스트와 유고브의 여론조사 결과 미국인의 58%가 쿠바 장악을 위한 군사력 사용에 반대했으며, 지지 응답은 17%에 그쳤다. 또 10만 명 이상이 쿠바 군사 침략을 저지하기 위해 의회를 향한 청원 등에 동참했다. (쿠바 현지 12월 28일 15:15)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-1515",
+   "id": "cd:2036680",
+   "ts": "2026-12-29T04:15:03+09:00",
    "model": "gemini:gemini-3.8-flash"
   },
   {
