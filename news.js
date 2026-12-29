@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T16:01:18+09:00",
+ "updated": "2026-12-29T16:15:59+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "16:00",
+   "title_es": "AJ: Cuba military facility hit by US made fuel-saving stoves, report says",
+   "title_ko": "AJ: 미국, 쿠바 그란마 군산업체 연료 절감 스토브 공장 타격",
+   "body_ko": "미국이 월요일 쿠바의 그란마 군산업체(Granma Military‑Industrial Company)를 공습했다고 AJ가 전했다. 쿠바 관계자는 이 시설이 열차 모터 수리·어선 개조와 연료 절감 스토브 제작을 계획하고 있었다고 밝혔다. 트럼프 전 대통령은 이곳이 비밀리에 드론을 제작·시험하고 있다고 주장했지만 쿠바 측은 이를 부인했다. 현장 사진에는 정면이 날아가고 2층에 불에 그을린 스토브가 흩어져 있다. 로이터에 따르면 디아스카넬 대통령이 4월에 방문했으며, 당시 시설장은 혁명군(FAR)과 해군 전투 준비를 보장한다는 취지라고 전했다. 라사로 라울 에르난데스 고메즈는 부표식 부두 건설·어선 개조·물탱크 제작·중국 기관차 전동기 수리·가정용품 제조 등 민간·지원 업무가 주를 이뤘다고 설명했다. 그는 가스·등유 부족으로 석탄·톱밥·장작을 연료로 하는 스토브 개발도 시작했다고 덧붙였다. (AJ 라이브블로그, 07:00:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286766",
+   "id": "aj:5286766",
+   "ts": "2026-12-29T16:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "15:45",
