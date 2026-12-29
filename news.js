@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T14:31:07+09:00",
+ "updated": "2026-12-29T14:46:02+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,31 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "14:40",
+   "title_es": "AJ: WATCH: Damage and destruction at Cuban site after US strikes",
+   "title_ko": "AJ: 디아스카넬 대통령, 미국 공습을 국제법 위반이라 규탄",
+   "body_ko": "미국이 쿠바 해군 조선소를 폭격한 뒤 하바나 군사 시설에서 손상이 확인됐으며, 현장에 파견된 군인들이 피해를 점검했다고 AJ가 전했다. 트럼프 대통령은 이번 공격이 쿠바의 드론·미사일 프로그램을 겨냥한 것이라고 주장했지만, 미겔 디아스카넬 대통령은 쿠바가 위협이 아니라고 부인하고 이번 공습을 국제법 위반이라고 규탄했다. (AJ 라이브블로그, 05:40:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286662",
+   "id": "aj:5286662",
+   "ts": "2026-12-29T14:40:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "14:30",
+   "title_es": "AJ: US advises citizens to reconsider travel to Cuba",
+   "title_ko": "AJ: 미국 국무부, 쿠바 여행 재고 촉구",
+   "body_ko": "미국 국무부는 쿠바의 ‘불안, 범죄, 전력 불안정’과 관광 목적의 미국 여행 금지를 이유로 미국인에게 쿠바 여행을 재고하라고 촉구했다고 AJ가 전했다. 이번 여행 권고는 국무부가 쿠바에 있는 미국인에게는 은신하고 시야에서 벗어나 있을 것을 권고한 지 몇 시간 만에 발표됐다. 트래블거브(TravelGov)의 트윗에도 같은 내용이 공유됐다. (AJ 라이브블로그, 05:30:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286643",
+   "x_post": "쿠바: 불안, 범죄, 전력 불안정 및 미국의 관광 목적 쿠바 여행 금지로 인해 여행을 재고하십시오. 전체 여행 권고를 읽어보세요: https://t.co/6mAaK6yoVH — TravelGov(@TravelGov), 2026년 12월 29일",
+   "id": "aj:5286643",
+   "ts": "2026-12-29T14:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "14:20",
