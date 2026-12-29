@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T17:18:28+09:00",
+ "updated": "2026-12-29T17:33:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:15",
+   "title_es": "AJ: China calls on US to stop military action against Cuba",
+   "title_ko": "AJ: 중국 — '쿠바에 대한 미국의 군사 행동 중단 촉구'",
+   "body_ko": "중국 외교부가 쿠바에 대한 공격과 관련해 미국이 지역 상황을 더 위험한 곳으로 몰아넣는 것을 피해야 한다고 촉구했다고 AJ가 전했다. 중국 외교부는 성명을 통해 워싱턴이 쿠바에 대한 군사 작전을 즉각 중단하고 모든 형태의 강압과 압박을 끝내야 한다고 밝혔다. (AJ 라이브블로그, 08:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287002",
+   "id": "aj:5287002",
+   "ts": "2026-12-29T17:15:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
   },
   {
    "time": "17:00",
