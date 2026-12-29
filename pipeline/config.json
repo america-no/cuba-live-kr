@@ -30,18 +30,57 @@
    "kind": "gemini",
    "model": "auto:pro",
    "key_env": "GEMINI_API_KEY",
+   "batch_size": 5,
+   "thinking_level": "low",
    "timeout": 150
   },
   {
    "kind": "gemini",
    "model": "auto:flash",
    "key_env": "GEMINI_API_KEY",
+   "batch_size": 5,
+   "thinking_level": "low",
    "timeout": 150
+  },
+  {
+   "kind": "openai",
+   "label": "openrouter:free",
+   "base_url": "https://openrouter.ai/api/v1",
+   "model": "auto",
+   "require_suffix": ":free",
+   "prefer": [
+    "deepseek",
+    "qwen",
+    "gemma",
+    "llama",
+    "mistral"
+   ],
+   "key_env": "OPENROUTER_API_KEY",
+   "batch_size": 4,
+   "timeout": 150,
+   "optional": true
+  },
+  {
+   "kind": "openai",
+   "label": "groq",
+   "base_url": "https://api.groq.com/openai/v1",
+   "model": "auto",
+   "prefer": [
+    "gpt-oss-120b",
+    "qwen",
+    "llama-3.3-70b",
+    "kimi"
+   ],
+   "key_env": "GROQ_API_KEY",
+   "batch_size": 3,
+   "timeout": 120,
+   "optional": true
   },
   {
    "kind": "gemini",
    "model": "auto:flash-lite",
    "key_env": "GEMINI_API_KEY",
+   "batch_size": 6,
    "timeout": 90,
    "min_pending_minutes": 30
   }

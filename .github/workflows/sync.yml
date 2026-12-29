@@ -37,6 +37,8 @@ jobs:
         run: python pipeline/sync.py --retranslate "$RETRANSLATE"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}   # 선택: 없으면 건너뜀
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}               # 선택: 없으면 건너뜀
           RETRANSLATE: ${{ inputs.retranslate }}
 
       # 번역 실패로 위 단계가 실패해도 실패 횟수(state.json)는 저장한다

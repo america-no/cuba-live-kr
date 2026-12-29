@@ -192,6 +192,12 @@ def main() -> int:
         log(f"첫 실행: 기존 게시 항목 {len(state['seen'])}건을 seen 으로 등록")
     state.setdefault("failures", {})
     state.setdefault("pending_since", {})
+    # 한도 소진 기록: {공급자 label: 재설정 시각}. 지난 기록은 지운다.
+    blocked = state.setdefault("quota_blocked", {})
+    now_utc = datetime.now(timezone.utc)
+    for k in [k for k, v in blocked.items() if datetime.fromisoformat(v) <= now_utc]:
+        del blocked[k]
+    blocked_before = dict(blocked)
 
     redo = {x.strip() for x in args.retranslate.split(",") if x.strip()}
     if redo:
@@ -233,7 +239,7 @@ def main() -> int:
             if i not in live and datetime.fromisoformat(since) < max_age:
                 del state["pending_since"][i]
         results, rejected = translate(new, cfg["providers"], cfg.get("batch_size", 3), log=log, waited=waited,
-                                      deadline=started + cfg.get("time_budget_seconds", 600))
+                                      deadline=started + cfg.get("time_budget_seconds", 600), blocked=blocked)
         for e in new:
             if e.id in results:
                 added.append(to_item(e, results[e.id]))
@@ -251,6 +257,8 @@ def main() -> int:
         news["updated"] = datetime.now(KST).isoformat(timespec="seconds")
         write_news(news)
 
+    if blocked != blocked_before:
+        state_changed = True
     state["meta"] = {**state.get("meta", {}), **meta}
     if state_changed:
         STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -258,6 +266,11 @@ def main() -> int:
     log(f"반영 {len(added)}건 / 번역 실패 {len(new) - len(added)}건 / 총 {len(news['items'])}건")
     write_outputs(added=len(added), failed=len(new) - len(added))
     if new and not added:
+        import translate as T
+        if T.LAST_UNEXPECTED == 0:
+            # 한도 소진·대기 규칙 때문에 미룬 것뿐 — 다음 실행에서 처리. 실패 알림을 보내지 않는다.
+            log("모든 공급자가 한도 소진/대기 중 — 항목은 대기열에 남김(정상)")
+            return 0
         return 1
     return 0
 
