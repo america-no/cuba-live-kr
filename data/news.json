@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T01:01:19+09:00",
+ "updated": "2026-12-30T01:16:17+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,42 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "01:10",
+   "title_es": "AJ: China’s envoy to UN urges US to immediately halt military action against Cuba",
+   "title_ko": "AJ: 중국 유엔 대사, 미국에 쿠바 공격 즉각 중단 촉구",
+   "body_ko": "중국 유엔 대사 후총은 안보리 회의에서 미국이 쿠바에 대한 ‘국제 규범 위반’ 및 ‘뻔뻔스러운’ 공격을 중단하고 ‘대화와 협력의 올바른 길’로 돌아설 것을 촉구했다. 그는 미국이 시행하고 있는 봉쇄·제재·강압을 즉시 종료해야 한다며, ‘봉쇄와 제재는 타국 국민을 짓누를 수 없고, 억압이 자국 문제를 해결하지 못한다’고 강조했다고 AJ가 전했다. (AJ 라이브블로그, 16:10:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288192",
+   "id": "aj:5288192",
+   "ts": "2026-12-30T01:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "01:05",
+   "title_es": "AJ: Cubans on ‘brink of survival’ amid US sanctions: Russia",
+   "title_ko": "AJ: 러시아 유엔대표, 미국 제재에 쿠바 ‘생존 위기’ 경고",
+   "body_ko": "러시아 유엔대표는 쿠바가 북쪽 이웃에 위협이 된 적 없으며, 오히려 상호 존중에 기반한 건설적 대화를 지속해 왔다고 강조했다. 반면 워싱턴은 정권 교체를 목표로 공개적으로 선언한 정책을 추진하고 있다며 비판했다. 그는 또한 쿠바 국민이 70년 넘게 미국의 경제·상업·금융 봉쇄 속에 살아왔고, 특히 지난해 에너지 분야 제한이 전례 없이 강화돼 섬 주민들을 생존 위기로 몰아넣었다고 덧붙였다. AJ가 전했다. (AJ 라이브블로그, 16:05:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288115",
+   "id": "aj:5288115",
+   "ts": "2026-12-30T01:05:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "01:00",
+   "title_es": "AJ: Putin reiterates support for Cuba during call with president",
+   "title_ko": "AJ: 푸틴, 쿠바 대통령과 통화… 워싱턴의 폭력 위법 지적",
+   "body_ko": "푸틴 대통령이 쿠바 디아스카넬 대통령과 12월 29일 통화해 워싱턴이 아바나에 대한 무력 사용은 국제법 위반이라고 비판했고, 모스크바는 쿠바 정부와 국민에 대한 확고한 연대를 표명했다. 양국은 다양한 분야에서 양국 협력 강화 방안도 논의했다고 크렘린이 전했다. (AJ 라이브블로그, 16:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287983",
+   "id": "aj:5287983",
+   "ts": "2026-12-30T01:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "00:55",
