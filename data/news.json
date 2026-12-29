@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T21:31:31+09:00",
+ "updated": "2026-12-29T21:46:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:30",
+   "title_es": "AJ: ‘No unified regional position in Latin America regarding US’s increasingly assertive security policy’",
+   "title_ko": "AJ: 마르도네스, 라틴아메리카 안보 정책 통합 부재 지적",
+   "body_ko": "칠레에 본부를 둔 싱크탱크 아테나랩(AthenaLab) 소속 마르도네스는 미국의 아바나 공습이 쿠바의 군사 역량 저하를 넘어, 특히 러시아·이란 등 초지역 강대국의 군사·기술적 존재와 카리브해에서 전략적 경쟁자를 차단하려는 워싱턴의 의도와도 관련돼 있다고 말했다고 AJ가 전했다. 그는 이번 공격이 ‘다른 국제 행위자들에게 전략적 메시지를 전달’하는 의미일 수 있지만, 쿠바의 드론 프로그램에 외국이 어느 정도 관여했는지는 아직 불분명하다고 덧붙였다. 또한 라틴아메리카가 지정학적 대립 무대로 전락할 위험이 커지고 있으며, 지역은 정치적으로 분열돼 워싱턴의 점점 강경해지는 안보 정책에 대한 통합된 입장이 없다고 강조했다. (AJ 라이브블로그, 12:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287445",
+   "id": "aj:5287445",
+   "ts": "2026-12-29T21:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "21:20",
