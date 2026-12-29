@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T02:01:14+09:00",
+ "updated": "2026-12-30T02:16:01+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:10",
+   "title_es": "AJ: Colombian UN envoy backs US attacks on Cuba",
+   "title_ko": "AJ: 콜롬비아 유엔 특사, 쿠바 공습 지지",
+   "body_ko": "콜롬비아 유엔 대사 마우리시오 가오나는 안보리에서 쿠바가 유럽·아프리카·아시아가 아니라 아메리카에 위치해 인터아메리카 체계의 법률을 적용받는다고 말하며, 독재 정권이 있다고 해서 지역·국제법 의무가 사라지는 것이 아니라고 주장했다고 AJ가 전했다. 가오나는 또한 콜롬비아 대통령 아벨라르도 데 라 에스프리엘라가 쿠바에 대한 공습을 ‘확고히 지지’한다고 밝혔다고 덧붙였다. (AJ 라이브블로그, 17:10:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288372",
+   "id": "aj:5288372",
+   "ts": "2026-12-30T02:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "02:07",
+   "title_es": "AJ: Waltz accuses Cuba of stockpiling weapons designed for offensive purposes",
+   "title_ko": "AJ: 월츠, 쿠바가 공격용 무기 비축 비난",
+   "body_ko": "미국 특사 월츠가 안보리 회의에서 쿠바의 무인 수상 무기·드론 보트가 선체를 폭파하도록 설계됐다는 사진을 제시했다고 AJ가 전했다. 그는 “이것은 평화적 목적이나 자위용이 아니라 공격용으로 만든 장치”라며, 이전에도 이와 유사한 사례가 있었고, 쿠바가 이란 정권이 후이시에게 무기를 공급한 것과 같은 기술을 비축하고 있다고 비난했다. (AJ 라이브블로그, 17:07:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288364",
+   "id": "aj:5288364",
+   "ts": "2026-12-30T02:07:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "01:55",
