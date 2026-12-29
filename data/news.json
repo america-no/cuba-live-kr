@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T22:01:18+09:00",
+ "updated": "2026-12-29T22:16:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:00",
+   "title_es": "AJ: ‘We have to eat what we can’: Experts warn of possible famine in Cuba",
+   "title_ko": "AJ: 전문가들, 쿠바 식량 위기 ‘먹을 수 있는 것만 먹어야’ 경고",
+   "body_ko": "전문가들은 워싱턴이 연료 봉쇄를 지속하면 쿠바의 식량 부족이 악화될 수 있다고 경고했다는 AJ가 전했다. 루시오 산타크루즈와 가족은 평생 처음으로 주식인 쌀을 재배하지 못했다. 그는 ‘쌀을 심으려면 터빈을 최소 이틀 가동해야 하는데 전기와 날씨가 우리를 방해했다’며 ‘끔찍한 한 해’라고 말했다. 쿠바는 대부분의 식량을 수입에 의존하는데, 5월 미국 제재 이후 두 유럽 대형 선사가 항구 정박을 중단했고 현재 수입 식량은 가격이 훨씬 높은 미국산이 대부분이다. 학교 접수원인 다야나 타마요는 ‘예전엔 가게에 가면 다양한 물건을 살 수 있었지만 이제는 모든 가게가 사유화돼 아무것도 살 여유가 없다’며 ‘얘야, 먹을 수 있는 것만 먹어야 해’라고 전했다. (AJ 라이브블로그, 13:00:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287379",
+   "id": "aj:5287379",
+   "ts": "2026-12-29T22:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "21:45",
