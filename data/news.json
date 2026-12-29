@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T00:01:21+09:00",
+ "updated": "2026-12-30T00:16:24+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:00",
+   "title_es": "AJ: ‘That would be suicidal’: Experts sceptical of Trump’s framing of Cuba as a military ‘menace’",
+   "title_ko": "AJ: 전문가들, 트럼프 대통령의 쿠바 군사 위협 주장 비판",
+   "body_ko": "트럼프 대통령이 쿠바를 신흥 군사 위협으로 규정하며 ‘공중 드론, 위협적인 미사일, 무인 수중 공격 시스템’과 ‘고도로 정교한’ 어뢰가 아바나 라 하바나 해군조선소에 축적돼 있다고 주장했지만, AJ가 전했다. 그러나 전 중앙정보국(CIA) 국장 존 브레넌은 트럼프 측이 제시한 드론 사진을 검토한 결과, 해당 장비는 ‘매우 미숙하고 기본적인’ 단거리 기기라고 평가했다. 브레넌은 ‘쿠바 정권이 미국에 위협이 된다고 생각하는 것은 웃기는 일’이라고 말했다. 다른 분석가들도 이 장비가 미국 본토에 실질적인 위협을 가할 사거리·탄두·기술력을 갖추지 못했다고 반박했다. 미국 대학 국제서비스학부 명예교수이자 미‑쿠바 관계 전문가인 필립 브렌너는 행정부의 주장을 ‘터무니없다’며, 쿠바 드론은 주로 감시와 영토 방어용이며 유의미한 공격 반경이 없다고 지적했다. 브렌너는 ‘쿠바는 자살적인 위협이 아니다’라며, ‘그 드론은 최대로도 쿠바에서 100km 이하(62마일) 거리만 비행할 수 있다’고 덧붙였다. (AJ 라이브블로그, 15:00:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287719",
+   "id": "aj:5287719",
+   "ts": "2026-12-30T00:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "23:45",
