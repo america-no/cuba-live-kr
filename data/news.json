@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T21:01:14+09:00",
+ "updated": "2026-12-29T21:16:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,31 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:10",
+   "title_es": "AJ: WATCH: ‘You think you’re going to die,’ Havana resident describes moment US attacked",
+   "title_ko": "AJ: 아멜리오 레이너, 미국 공격 순간 '죽을 것 같다'고 전해",
+   "body_ko": "아멜리오 레이너는 월요일 아바나에 있는 해군 조선소가 미국의 공격을 받자 잠에서 깨어났다고 AJ가 전했다. 그는 집 전체가 흔들리는 순간을 목격했으며, 해당 영상을 아래에서 확인할 수 있다. (AJ 라이브블로그, 12:10:00 UTC)",
+   "tag": "현장",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287427",
+   "id": "aj:5287427",
+   "ts": "2026-12-29T21:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "21:00",
+   "title_es": "AJ: Slovakia says EU statement on Cuba not strong enough",
+   "title_ko": "AJ: 슬로바키아, EU 성명 미 비난 미흡 비판",
+   "body_ko": "슬로바키아는 26개 회원국이 지지한 EU 성명이 미국을 국제법 위반으로 명시하지 않아 서명하지 않았다고 AJ가 전했다. EU 외교정책 수장 카야 칼라스는 모든 당사자에게 최대한 자제하고 추가 군사행동을 삼가라고 촉구했지만, 슬로바키아 외교부는 '미국이 어제 정오에 쿠바를 공격한 것을 명백히 규탄한다'며 '국제법 위반을 거부한다'고 밝혔다. 유럽 외교행동청(EEAS)의 성명이 미국을 지목하지 못한 점을 비판했다. 슬로바키아는 러시아 침공 이후 우크라이나 지원 문제로 EU 집행부와 자주 충돌해 왔다. 또한, 프라하에서 푸틴 대통령과 회담을 가진 슬로바키아 총리 로버트 피코는 X에 'CUBA POSES NO THREAT TO ANYONE'이라며 미국의 '군사적 침략'을 규탄했다. (AJ 라이브블로그, 12:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287401",
+   "x_post": "쿠바는 누구에게도 위협이 되지 않는다 — 로버트 피코(슬로바키아 총리)(@RobertFicoSVK), 2026년 12월 28일",
+   "id": "aj:5287401",
+   "ts": "2026-12-29T21:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "20:50",
