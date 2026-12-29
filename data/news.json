@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T23:16:06+09:00",
+ "updated": "2026-12-29T23:31:38+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:30",
+   "title_es": "AJ: Slovakia is asking why the EU is not questioning the legality of the strikes under international law",
+   "title_ko": "AJ: 슬로바키아, EU가 쿠바 공습 합법성 의문 제기 안 함에 질문",
+   "body_ko": "EU가 쿠바 공습에 대해 법적 정당성을 묻지 않는 것에 대해 슬로바키아가 질문하고 있다고 AJ가 전했다. EU 27국은 집단적인 규탄 목소리를 내고 있다. 지난 밤 EU 외교정책 수장 카야 칼라스가 발표한 성명은 27중 26개국이 서명했으며, 침착·절제·외교의 중요성을 강조했다. 미국의 쿠바 공습은 베네수엘라에 대한 미국 급습과 마두로 납치 사건을 떠올리게 한다는 평가가 나오고, EU 역시 26개국이 서명한 규탄 성명을 발표했다. 헝가리는 당시 유일하게 서명하지 않았으며, 이번에 서명하지 않은 슬로바키아는 성명이 충분히 강력하지 않다며 비판했다. 슬로바키아는 국제법 하에 공습의 합법성을 묻지 않는 EU에 이유를 묻고 있다. 프랑스의 에마뉘엘 마크론 대통령은 이는 국제법 위반이라고 주장했으며, 벨기에도 동의했다. 이탈리아 외교부 장관은 군사 행동보다 외교가 우선돼야 한다고 밝혔다. (AJ 라이브블로그, 14:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287711",
+   "id": "aj:5287711",
+   "ts": "2026-12-29T23:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "23:15",
+   "title_es": "AJ: ‘Frustration and anger’ on Capitol Hill after US strikes on Cuba",
+   "title_ko": "AJ: 미국 쿠바 공습에 대한 의회·상원 ‘좌절·분노’",
+   "body_ko": "미국의 쿠바 공습에 대해 의회와 상원에서 좌절과 분노가 표출되고 있다고 AJ가 전했다. 의회·상원 의원들은 받은 브리핑에 경보감을 표시했다. ‘여덟인 그룹’ 지도부와 정보 위원회, 양당 하원의장·상원의장은 월요일 마르코 루비오 국무장관으로부터 브리핑을 받았다. 브리핑은 대통령이 기자회견에서 밝힌 바와 같이 쿠바 내 무기 존재가 선제 타격의 근거였지만 임박한 위협은 없었다는 점을 확인시켰으며, 이는 의회에 큰 좌절과 분노를 일으켰다. 민주당은 루비오 장관과 피트 헤그세스 국방장관에 대한 추가 증언을 요구하고, 하원에서는 대통령의 전쟁 권한을 제한하려는 조치를 준비 중이다. (AJ 라이브블로그, 14:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287693",
+   "id": "aj:5287693",
+   "ts": "2026-12-29T23:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "23:00",
