@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T01:31:34+09:00",
+ "updated": "2026-12-30T01:46:32+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "01:37",
+   "title_es": "AJ: UK envoy to UN calls for ‘peaceful way forward’ to US conflict with Cuba",
+   "title_ko": "AJ: 영국 유엔 대사, ‘미국-쿠바 갈등 평화적 해결’ 촉구",
+   "body_ko": "영국 유엔 대사 사라 맥인토시가 미국의 쿠바 공격에 대해 ‘평화적 해결’이 필요하다고 주장했다고 AJ가 전했다. 그녀는 ‘쿠바 문제는 군사적으로 해결될 수 없다’며 외교와 대화를 기반으로 한 방안을 모색하겠다고 밝혔다. 맥인토시는 영국이 ‘지역 파트너·미국·쿠바 정부와 협력해 쿠바 국민의 고통을 경감하고 정치·경제 개혁을 추진하며 충돌 위험을 높이지 않는 방향’으로 나아가고자 한다고 강조했다. 또한 영국은 오랫동안 미국의 섬에 대한 무기 금수조치를 해제할 것을 요구해 왔다고 전했다. 그녀는 ‘모든 당사자가 평화적 길을 모색할 것을 촉구한다’고 덧붙였다. (AJ 라이브블로그, 16:37:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288277",
+   "id": "aj:5288277",
+   "ts": "2026-12-30T01:37:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "01:35",
+   "title_es": "AJ: Trump acted to protect US from ‘growing military threat’, says US envoy",
+   "title_ko": "AJ: 미국 대사: 트럼프, ‘증가하는 군사 위협’ 대비 행동",
+   "body_ko": "미국 유엔 대사 마이크 왈츠가 안보리 회의에서 트럼프 대통령이 어제 쿠바에 대한 공격을 감행한 것이 ‘의무를 다한 것’이라고 말했다고 AJ가 전했다. 그는 ‘플로리다 주에서 90마일 떨어진 곳에 있는 성장하는 공격적 군사 위협으로부터 미국 본토를 보호하기 위해 정밀 타격을 명령했다’며, 쿠바 정권의 드론·미사일 공격 프로그램 핵심 시설을 파괴했다고 설명했다. 왈츠는 이번 공격이 밤에 이루어졌으며 ‘민간인 사상자를 의도적으로 피하기 위해’ 진행됐다고 강조했다. 그는 대통령의 결정이 옳았으며 미국인과 쿠바계 미국인 모두가 이를 환호하고 있다고 덧붙였다. (AJ 라이브블로그, 16:35:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288237",
+   "id": "aj:5288237",
+   "ts": "2026-12-30T01:35:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "01:25",
