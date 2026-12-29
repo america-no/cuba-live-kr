@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T00:31:10+09:00",
+ "updated": "2026-12-30T00:46:05+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:35",
+   "title_es": "AJ: UN chief condemns US strikes on Cuba in emergency Security Council meeting",
+   "title_ko": "AJ: 유엔 사무총장, 쿠바 공습 ‘최종 개입’ 전이라며 규탄",
+   "body_ko": "유엔 사무총장 안토니우 구테흐스가 쿠바에 대한 미국 공습을 국제법 위반이라 규탄하며, 이번 발언이 12월 31일에 끝나는 10년 임기 마지막 ‘최종 개입’이 될 가능성이 있다고 밝혔다고 AJ가 전했다. 구테흐스 사무총장은 러시아와 중국이 소집한 안보리 긴급회의에서 “이러한 상황에서도 원칙을 명확히 말해야 한다”고 강조했다. 그는 월요일에도 아바나와 워싱턴 간 긴장 완화와 대화, 자제 필요성을 촉구한 바 있다. (AJ 라이브블로그, 15:35:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288045",
+   "id": "aj:5288045",
+   "ts": "2026-12-30T00:35:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "00:30",
+   "title_es": "AJ: Sherritt International signals potential restart of Cuban mine",
+   "title_ko": "AJ: 샤리트 인터내셔널, 쿠바 광산 재가동 신호",
+   "body_ko": "캐나다 샤리트 인터내셔널이 쿠바 최대 니켈·코발트 광산의 재가동 여부를 연례총회에서 신호할 수 있다고 밝혔다고 AJ가 전했다. 샤리트는 해당 광산 50% 지분을 보유하고 있으며, 올해 토론토 증시에서 주가가 7% 하락했다가 미국의 쿠바 공습 직후 Tradegate 소매 플랫폼에서 57% 급등했다. 채굴업체는 트럼프 동료가 운영하는 길론 캐피털에 지배 지분을 양도 논의 중이며, 길론과 협력해 미국 재무부 해외자산통제국(OFC) 허가를 받아 운영 재개를 추진하고 있다. 쿠바는 세계 5위 코발트 생산국이며, 대부분의 니켈·코발트는 중국에 수출된다. (AJ 라이브블로그, 15:30:00 UTC)",
+   "tag": "경제",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287911",
+   "id": "aj:5287911",
+   "ts": "2026-12-30T00:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "00:15",
