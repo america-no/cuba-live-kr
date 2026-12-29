@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T17:33:04+09:00",
+ "updated": "2026-12-29T17:46:25+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:40",
+   "title_es": "AJ: Wingo and Caribbean Airlines freeze flights to Cuba",
+   "title_ko": "AJ: 윙고·카리브항공, 쿠바행 항공편 동결",
+   "body_ko": "콜롬비아 저가항공 윙고와 트리니다드·토바고 기반 카리브항공이 쿠바행 항공편을 동결했다고 AJ가 전했다. 윙고는 2026년 12월 30일부터 2027년 1월 3일까지 아바나 왕복 항공편을 예약한 승객에게 유연한 조치를 적용하고, 위약금 없이 변경이 가능하다고 밝혔다. 카리브항공도 동일 객실 등급의 향후 아바나 운항으로 무수수료 재예약이 가능하다고 전했다. 두 항공사는 언제 재개될지 언급하지 않았다. (AJ 라이브블로그, 08:40:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287026",
+   "id": "aj:5287026",
+   "ts": "2026-12-29T17:40:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "17:30",
+   "title_es": "AJ: Condemning US attack on Cuba an ‘imperative for all peace-loving countries’",
+   "title_ko": "AJ: 중국, ‘평화 국가들의 의무’라며 쿠바 공습 규탄",
+   "body_ko": "베이징에 본부를 둔 중국·글로벌화센터 부사장 빅터 가오 부사는 중국이 미국의 쿠바 공습을 ‘전 세계 평화 애호 국가들의 의무’라며 규탄했다고 AJ가 전했다. 가오 부사는 “중국은 베네수엘라·이란·이번 쿠바에 대한 미국의 전쟁을 침략 전쟁이라 규탄한다”고 말했다. 그는 미국 해안과 가까운 만큼 미국인들이 전쟁을 자국 문앞에 들여오는 것을 용납하지 않을 것이라며, 미국 국민이 가장 먼저 비판할 것이라고 덧붙였다. 또한 이번 공격이 중국‑미 관계에서 이룬 진전을 모두 무산시키지는 않을 것이라고 강조했다. (AJ 라이브블로그, 08:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286996",
+   "id": "aj:5286996",
+   "ts": "2026-12-29T17:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "17:15",
