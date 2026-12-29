@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T05:16:04+09:00",
+ "updated": "2026-12-30T05:46:03+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "05:30",
+   "title_es": "AJ: Trump did not have ‘red-hot letter’ marking imminent threat from Cuba, says Waltz",
+   "title_ko": "AJ: 미국 유엔특사 왈츠, 트럼프 ‘빨간 편지’ 없었다 주장",
+   "body_ko": "미국 유엔특사 마이크 왈츠는 트럼프가 쿠바의 임박한 위협을 나타내는 ‘빨간 편지’를 가지고 있지 않다고 말했다고 AJ가 전했다. 왈츠는 트럼프가 ‘다음 시간 안에 무언가가 일어날 것’이라는 의미의 빨간 편지를 갖고 있지 않다고 강조했다. 그는 1월 1일 백악관 대변인으로 임명될 예정이며, CNN 기자 다나 바시와의 인터뷰에서 트럼프가 ‘우리가 오랫동안 지켜본 능력을 바탕으로 그런 사태가 일어나지 않도록 조치를 취할 것’이라고 전했다. (AJ 라이브블로그, 20:30:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288795",
+   "id": "aj:5288795",
+   "ts": "2026-12-30T05:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "05:15",
