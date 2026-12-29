@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T22:16:00+09:00",
+ "updated": "2026-12-29T22:31:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:15",
+   "title_es": "AJ: If you’re just joining us",
+   "title_ko": "AJ: 미겔 디아스카넬, 멕시코 대통령에 감사…미국 공습 비판",
+   "body_ko": "쿠바 대통령 미겔 디아스카넬이 멕시코 대통령 클라우디아 셰인바움 파르도에게 지지를 감사했다는 내용이 AJ가 전했다. 그는 앞서 국제 연대 촉구 발언 이후 멕시코의 지원에 감사를 표했다. 유엔 안전보장이사회는 쿠바 사태에 대해 긴급회의를 열 예정이다. 영국 총리와 외무장관은 미국의 공습을 ‘증거가 없어 지원할 수 없다’며 비판했다. 이란 외교부 장관 압바스 아라그치가 미국을 ‘국제 평화와 안보에 대한 실질적 위협’이라고 규탄했다. 팔레스타인 측도 쿠바 공격을 규탄하며 국가 주권과 독립을 존중해야 한다고 강조했다. 여러 항공사는 쿠바행 운항을 중단했으며, 마이애미 국제공항은 지연 및 취소 가능성을 경고했다. (AJ 라이브블로그, 13:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287600",
+   "id": "aj:5287600",
+   "ts": "2026-12-29T22:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "22:00",
