@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T20:01:13+09:00",
+ "updated": "2026-12-29T20:15:59+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "20:00",
+   "title_es": "AJ: Trump’s priority is ‘dominance in the Western Hemisphere’",
+   "title_ko": "AJ: 트럼프, 서반구 ‘지배’ 목표… 쿠바·이란·중국·러시아 영향 차단 촉구",
+   "body_ko": "공화당 전략가이자 전 백악관 관계자인 마크 페이플은 트럼프 대통령이 쿠바에 대한 러시아·중국 영향력을 제거하려 한다고 AJ가 전했다. 그는 “러시아와 중국이 쿠바를 정보 전초기지로 이용하고 있다”고 지적했고, 쿠바가 이란과 협력하는 것에도 불만을 표했다. 또한 트럼프는 아바나 교도소에 수감된 정치범 석방과 자유·공정한 선거를 원한다는 입장을 밝혔다. 페이플은 이러한 사안들 중 서반구에서의 영향력·지배 확보와 이란·중국·러시아와 같은 미국 경쟁자를 배제하는 것이 트럼프의 최우선 과제라고 덧붙였다. (AJ 라이브블로그, 11:00:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287328",
+   "id": "aj:5287328",
+   "ts": "2026-12-29T20:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "19:45",
