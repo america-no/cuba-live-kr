@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T16:15:59+09:00",
+ "updated": "2026-12-29T16:31:26+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "16:15",
+   "title_es": "AJ: WATCH: Thousands march with President Diaz-Canel in Havana to condemn US strikes",
+   "title_ko": "AJ: 디아스카넬 대통령, 미국 공습 규탄 시위 이끌어",
+   "body_ko": "수천 명의 쿠바인들이 아바나에서 미겔 디아스카넬 대통령과 함께 최근 미국의 쿠바 공습에 맞서 행진했다고 AJ가 전했다. 아래 영상에서 모습을 확인할 수 있다. (AJ 라이브블로그, 07:15:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286860",
+   "id": "aj:5286860",
+   "ts": "2026-12-29T16:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "16:00",
