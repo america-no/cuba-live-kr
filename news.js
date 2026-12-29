@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T18:16:18+09:00",
+ "updated": "2026-12-29T18:31:29+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "18:20",
+   "title_es": "AJ: If you’re just joining us",
+   "title_ko": "AJ: 쿠바 사태 주요 동향 — 미 여행재고 권고·각국 반응·항공편 중단",
+   "body_ko": "최근 대쿠바 공습 이후 각국의 반응과 조치가 이어지고 있다고 AJ가 전했다. 미국 정부는 '불안, 범죄, 불안정한 전력 공급'과 관광 목적 여행 금지를 이유로 3단계 여행경보를 발령하고 자국민에게 쿠바 여행 재고를 촉구했다. 모하마드 바게르 갈리바프 이란 의회의장은 미국의 행동이 '정글의 법칙'을 세우려는 시도를 반영한다고 비판했다. 중국과 일본은 긴장 완화와 군사행동 중단을 촉구했다. 에드 밀리밴드 영국 외무장관은 공격을 정당화할 증거를 보지 못했다며 '그것이 우리가 이를 지지할 수 없는 이유'라고 밝혔다. 한편 파나마 코파항공, 트리니다드토바고 캐리비안항공, 콜롬비아 윙고 등 항공사들은 쿠바행 항공편 운항을 중단했다. (AJ 라이브블로그, 09:20:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287175",
+   "id": "aj:5287175",
+   "ts": "2026-12-29T18:20:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "18:10",
