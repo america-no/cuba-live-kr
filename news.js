@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T02:46:02+09:00",
+ "updated": "2026-12-30T03:01:14+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:50",
+   "title_es": "AJ: US attack in Cuba shows ‘desperation’ to disentangle from the war on Iran, says Rezaei",
+   "title_ko": "AJ: 이란 안보수석 레자에이, 미국 쿠바 공습 ‘이란 전쟁 탈피 절박함’ 주장",
+   "body_ko": "이란 최고국가안전보장회의 비서관 모센 레자에이는 X에 ‘불법적이고 연극적인 쿠바 공습은 근거 없는 구실 아래 워싱턴이 이란 전쟁 수렁에서 벗어나려는 절박함을 드러낸다’고 썼다고 AJ가 전했다. 레자에이는 이어 이번 공격이 미국이 잃어버린 신뢰를 회복하려는 실패한 시도라고 덧붙였다. (AJ 라이브블로그, 17:50:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288036",
+   "id": "aj:5288036",
+   "ts": "2026-12-30T02:50:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "02:35",
