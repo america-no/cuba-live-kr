@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T13:16:40+09:00",
+ "updated": "2026-12-29T13:31:06+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "13:22",
+   "title_es": "RT: Vietnam calls for immediate halt to military operations against Cuba",
+   "title_ko": "RT: 베트남, 쿠바에 대한 군사작전 즉각 중단 촉구",
+   "body_ko": "베트남이 쿠바에 대한 군사작전을 즉시 중단할 것을 요구하고 카리브 국가의 독립·주권·영토 보전을 굳게 지지한다고 RT가 전했다. 베트남 외교부 대변인 팜 투 행은 하노이가 주권 국가에 대한 무력 사용을 반대하며 국제법·유엔 헌장에 따라 분쟁을 평화적으로 해결할 것을 촉구했다고 밝혔다. (RT, 04:22 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:9ab3fd023884",
+   "ts": "2026-12-29T13:22:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "13:10",
