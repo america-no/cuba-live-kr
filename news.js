@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T19:31:04+09:00",
+ "updated": "2026-12-29T19:46:09+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "19:30",
+   "title_es": "AJ: UK stopped short of declaring US strikes on Cuba illegal",
+   "title_ko": "AJ: 영국 정부 — 미국의 쿠바 공습에 대해 '불법' 규정은 회피",
+   "body_ko": "영국 정부가 미국의 쿠바 공습에 대해 명시적인 불법 규정을 내놓지 않았다고 AJ가 전했다. 영국 정부는 불과 11일 전 유엔 식량계획(WFP)을 통해 쿠바에 대한 원조를 재개한 바 있어 이번 사태로 매우 난처한 처지에 놓였다. 앤디 버넘 총리는 아직 직접적인 언급을 하지 않았으며, 데이비드 밀리밴드 외교장관은 공격을 규탄하는 단계까지는 나아가지 않은 채 매우 신중한 태도를 보였다. 밀리밴드 장관은 영국 정부가 군사 행동을 정당화할 증거를 확인하지 못했기에 정부 차원에서 이를 지지할 수 없다고 밝혔다. 밀리밴드 장관은 어제 밤늦게 마르코 루비오 미국 국무장관과 통화해 미국이 원하는 쿠바의 정치 개혁을 이끌어내기 위한 비군사적 해결책을 논의했다고 밝혔다. 한편, 27명의 하원의원을 포함한 40명의 국회의원은 버넘 총리에게 모호한 태도를 버리고 이번 공습을 불법으로 선언할 것을 요구하는 서한을 보냈다. (AJ 라이브블로그, 10:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287321",
+   "id": "aj:5287321",
+   "ts": "2026-12-29T19:30:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
   },
   {
    "time": "19:15",
