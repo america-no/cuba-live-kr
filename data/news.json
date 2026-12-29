@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T15:01:13+09:00",
+ "updated": "2026-12-29T15:16:03+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "15:00",
+   "title_es": "AJ: Malaysia condemns US strikes on Cuba",
+   "title_ko": "AJ: 말레이시아 외교부, 미국 쿠바 공습 규탄",
+   "body_ko": "말레이시아 외교부는 미국의 쿠바 공습을 규탄하고 국제사회와 유엔에 상황 진정을 위한 긴급 조치를 촉구했다고 AJ가 전했다. X에 올린 성명에서 이번 공격을 ‘주권과 영토 보전 원칙에 대한 심각한 위반’이라 규정하고, 모든 당사자에게 ‘최대한의 자제’를 당부했다. (AJ 라이브블로그, 06:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286675",
+   "id": "aj:5286675",
+   "ts": "2026-12-29T15:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "14:50",
