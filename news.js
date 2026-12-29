@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T04:31:06+09:00",
+ "updated": "2026-12-30T05:01:16+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "04:45",
+   "title_es": "AJ: WATCH: Why Cuba’s mineral reserves matter to the United States",
+   "title_ko": "AJ: 쿠바 광물 매장량, 미국에 전략적 의미",
+   "body_ko": "워싱턴과 아바나 간 긴장이 고조되는 가운데, 쿠바의 광물 매장량이 전략적 중요성으로 주목받고 있다고 AJ가 전했다. 섬은 전 세계 다섯 번째 규모인 약 50만 톤의 코발트를 보유하고 있으며, 이는 미국이 보유한 양의 7배에 해당한다. 코발트는 충전식 배터리·항공우주·군사 기술에 필수적이다. 그러나 쿠바는 전 세계 공급량의 1%만 생산하고, 연료 부족과 투자 제한으로 채굴 산업이 제약을 받고 있다. (AJ 라이브블로그, 19:45:00 UTC)",
+   "tag": "경제",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288702",
+   "id": "aj:5288702",
+   "ts": "2026-12-30T04:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "04:15",
