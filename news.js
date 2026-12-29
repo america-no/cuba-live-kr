@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T22:31:04+09:00",
+ "updated": "2026-12-29T22:46:06+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:30",
+   "title_es": "AJ: Burnham reiterates that UK ‘can’t support’ US strikes on Cuba",
+   "title_ko": "AJ: 앤디 버넘 영국 총리: '미국의 쿠바 공습을 지지할 수 없다'",
+   "body_ko": "앤디 버넘 영국 총리가 미국의 쿠바 공습에 대해 에드 밀리밴드 외교장관이 앞서 발표한 신중한 입장을 재확인했다고 AJ가 전했다. 밀리밴드 장관은 이번 공습을 '불법'이라고 명시하지는 않았다. 버넘 총리는 X(트위터)를 통해 '우리는 미국의 쿠바 행동을 정당화할 증거를 보지 못했으며, 이를 지지할 수 없다'고 밝혔다. 이어 '우리는 긴장 완화와 외교에 집중하고 있으며, 미국 및 파트너 국가들과 연락을 취하고 있다'고 덧붙였다. (AJ 라이브블로그, 13:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287559",
+   "id": "aj:5287559",
+   "ts": "2026-12-29T22:30:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
   },
   {
    "time": "22:15",
