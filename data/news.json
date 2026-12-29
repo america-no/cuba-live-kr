@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T01:16:17+09:00",
+ "updated": "2026-12-30T01:31:34+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,42 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "01:25",
+   "title_es": "AJ: Panama’s UN ambassador warns of ‘grave danger’ US strikes pose to Latin America",
+   "title_ko": "AJ: 파나마 UN 대표, 미국 공습이 라틴아메리카에 ‘중대한 위험’ 경고",
+   "body_ko": "파나마 유엔 대사 엘로이 알파로 데 알바가 미국 공습이 라틴아메리카와 카리브해의 평화와 안보에 ‘중대한 위험’을 초래한다고 경고했다고 AJ가 전했다. 그는 안보리 비상회의에서 국제법과 유엔 헌장의 존중을 긴급히 호소했으며, ‘우리의 역사적 경험은 이러한 원칙을 지키는 것이 얼마나 중요한지 보여준다’고 강조했다. (AJ 라이브블로그, 16:25:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288242",
+   "id": "aj:5288242",
+   "ts": "2026-12-30T01:25:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "01:19",
+   "title_es": "AJ: ‘Immediate end to the intimidation and provocations against Havana’: Russia",
+   "title_ko": "AJ: 러시아, ‘아바나에 대한 위협·도발 즉각 중단’ 촉구",
+   "body_ko": "러시아 대표가 유엔 안보리에서 ‘아바나에 대한 위협과 도발을 즉각 중단하라’고 촉구했다고 AJ가 전했다. 그는 ‘워싱턴이 라틴아메리카를 자체 뒷마당으로 여기며 신식민주의적 명령을 주권 국가에 강요하고, 힘을 통한 평화라는 개념을 내세운다’고 비판했다. 이어 ‘이 정책은 2014년에 평화 지대로 선언된 지역의 안보와 안정을 약화시키려는 목적이다’라고 설명했다. ‘쿠바를 사회경제적 붕괴로 몰아넣으려는 시도는 대규모 이주 위기를 촉발할 위험이 있으며, 그 결과는 미국 자체에도 되돌아올 수 있다’고 경고했다. 네벤지아는 미국 관계자들이 이번 공격에 반대하고 있다는 점도 주목했다. 그는 ‘쿠바에서 일어나는 일은 인권을 외치며 큰소리치는 이들에게 시험대가 될 것’이라며, ‘오늘 그들은 쿠바 국민을 지원하는 구체적 행동으로 선언을 입증할 기회를 얻었다’고 말했다. 마지막으로 ‘국제사회와 특히 안보리는 사건에 대한 객관적이고 타협 없는 평가를 내려야 하며, 아바나에 대한 위협과 도발을 즉각 중단하고 상황을 정치·외교적 경로로 되돌려 추가 확산을 방지해야 한다’고 촉구했다. (AJ 라이브블로그, 16:19:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288197",
+   "id": "aj:5288197",
+   "ts": "2026-12-30T01:19:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "01:18",
+   "title_es": "AJ: Russia calls US measures on Cuba ‘outrageous’",
+   "title_ko": "AJ: 러시아, 미국의 쿠바 대책을 ‘터무니없다’고 비난",
+   "body_ko": "러시아 외교부 차관인 바실리 네벤지아가 미국이 쿠바를 테러 지원국 명단에 포함한 것이 ‘터무니없다’고 비난했다고 AJ가 전했다. 그는 ‘쿠바를 미국 테러 지원국 명단에 포함한 어처구니없는 조치가 쿠바의 대외 무역과 금융 거래에 주요 장애가 되고 있다’고 말했다. 이어 ‘미국이 만든 공공 상황을 쿠바 정부 탓으로 돌리는 시도는 특히 냉소적이다’고 덧붙였다. ‘경제적 질식으로 목표를 달성하지 못한 미국 행정부가 직접 군사 개입에 나섰다’며, ‘수십 년 간의 봉쇄에도 불구하고 다른 민족을 지속적으로 지원해 온 쿠바를 공격 목표로 삼은 것은 더욱 터무니없다’고 강조했다. (AJ 라이브블로그, 16:18:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288181",
+   "id": "aj:5288181",
+   "ts": "2026-12-30T01:18:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "01:10",
