@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T18:02:15+09:00",
+ "updated": "2026-12-29T18:16:18+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "18:10",
+   "title_es": "AJ: Japan’s foreign minister urges US, Cuba to de-escalate tensions",
+   "title_ko": "AJ: 일본 외무장관: '미국·쿠바, 긴장 완화와 외교적 해결 촉구'",
+   "body_ko": "일본 외무장관 모테기(모테기 토시미쓰)가 미국과 쿠바에 ‘추가적인 긴장을 피하고 외교로 조속한 긴장 완화를 목표로 해야 한다’고 촉구했다고 AJ가 전했다. 그는 성명에서 일본이 자유·민주주의·법치를 중시하고 국제법 원칙을 지속적으로 존중해 왔다며, 쿠바 국민 삶의 개선을 위한 노력이 이어지길 바란다고 밝혔다. (AJ 라이브블로그, 09:10:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287122",
+   "id": "aj:5287122",
+   "ts": "2026-12-29T18:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "18:00",
+   "title_es": "AJ: Iranian officials say US attack on Cuba carried out due to its failure in Iran",
+   "title_ko": "AJ: 이란 관료, '미국 쿠바 공격은 이란 실패 때문'",
+   "body_ko": "이란 당국은 미국이 이란을 제압하지 못한 데 대한 보복으로 쿠바를 공격했다고 주장한다며, 이번 사태가 쿠바와 연관돼 있다고 밝혔다고 AJ가 전했다. 이란 관료들은 미국의 행동을 국제법 및 타국 주권 위반이라며 쿠바 당국에 연대를 표명했다. (AJ 라이브블로그, 09:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287071",
+   "id": "aj:5287071",
+   "ts": "2026-12-29T18:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "17:50",
