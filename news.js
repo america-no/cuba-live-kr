@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T13:46:01+09:00",
+ "updated": "2026-12-29T14:01:13+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,43 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "13:54",
+   "title_es": "RT: Anti-war protesters gather outside US Embassy in Seoul over Cuba attack",
+   "title_ko": "RT: 서울 주한미대사관 앞, 반전 시위… 쿠바 공격 규탄",
+   "body_ko": "서울 주한미대사관 앞에서 반전 시위대가 미국의 쿠바 공격을 규탄했다\"라고 RT가 전했다. 한국의 노동조합·시민사회 단체·좌파 정당도 추가 시위를 예고하며, 이번 공습을 주권 국가에 대한 불법적인 침략 행위라고 비난했다. (RT, 04:54 GMT)",
+   "tag": "시민사회",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "[긴급 기자회견] 미국의 쿠바 침공 규탄! 일시: 12월 29일(화) 오전 11시 장소: 주한 미국 대사관 앞 주최: 노동자연대 — 노동자연대(@ws_or_kr), 2026년 12월 29일",
+   "id": "rt:4e81f0a41374",
+   "ts": "2026-12-29T13:54:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "13:50",
+   "title_es": "AJ: ‘Cuba is not suicidal’",
+   "title_ko": "AJ: 전문가: 쿠바가 미국을 공격한다면 자살 행위",
+   "body_ko": "전문가들은 쿠바가 미국을 공격할 능력이나 의도가 있는지 의문을 제기했다\"라고 AJ가 전했다. 미국 대학교 국제서비스학부 명예교수 필립 브레너는 쿠바의 드론이 감시용으로 설계됐으며, 군사용으로 개조하더라도 미국 본토에 도달할 수 없다고 설명했다. 그는 “쿠바가 미국을 공격한다면 자살 행위가 될 것이며, 쿠바는 자살적이지 않다”고 말했다. 브레너는 트럼프 대통령의 주장을 ‘터무니없다’고 일축했지만, 미국의 공격이 대통령에게 협상에 나설 ‘얼굴을 살리는’ 방법이 될 수 있다고 지적했다. 트럼프는 월요일에 루비오 상원의원이 쿠바 고위 관계자와 접촉했으며 추가 회담이 계획됐다고 밝혔다. 그러나 아바나는 협상이 진행 중이라는 주장을 부인했다. 브레너는 “대화와 최후통첩은 있었지만, 실질적인 협상은 아니다”라고 덧붙였다. (AJ 라이브블로그, 04:50:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286478",
+   "id": "aj:5286478",
+   "ts": "2026-12-29T13:50:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "13:48",
+   "title_es": "RT: Indonesia expresses concern over Cuba tensions",
+   "title_ko": "RT: 인도네시아, 쿠바 사태 우려… 지역·국제 안보 위협 경고",
+   "body_ko": "인도네시아는 쿠바 상황에 우려를 표명했다\"라고 RT가 전했다. 인도네시아 외교부는 긴장이 고조되면 지역·국제 평화와 안정을 해칠 수 있다며 우려를 나타냈다. 외교부는 유엔 헌장의 기본 원칙인 주권과 영토 보전 존중을 강조하며 모든 당사자가 자제하고 평화적 해결을 모색할 것을 촉구했다. 또한 아바나 주재 인도네시아 대사관이 쿠바에 체류 중인 41명의 인도네시아 국민 모두와 연락해 안전을 확인했다고 전했다. (RT, 04:48 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:bdda45dc72d7",
+   "ts": "2026-12-29T13:48:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "13:40",
