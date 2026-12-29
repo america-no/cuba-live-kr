@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T12:20:57+09:00",
+ "updated": "2026-12-29T12:46:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,43 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "12:30",
+   "title_es": "AJ: US lawmaker says diplomats in Havana were not warned before strikes",
+   "title_ko": "AJ: 미 의회 의원, 하바나 외교관 사전 경고 없었다며 트럼프 비난",
+   "body_ko": "미국 민주당 하원의원 스티븐 린치가 트럼프 행정부가 쿠바에 대한 공습을 시행하면서 하바나 주재 미국 외교관들에게 사전 경고를 하지 않았다고 비난했다고 AJ가 전했다. 린치는 X에 '공습 후에야 외교관들에게 공개 장소에 나타나지 말라며 경고했다'며 쿠바 주민들의 보복을 우려한 것이라고 적었다. 그는 또한 트럼프가 '여덟인 위원회' 등 의회 지도부에 사전 통보 없이 공격을 명령했다고 주장했다. 린치는 쿠바가 미국을 공격할 능력이나 의도가 없다는 증거가 없으며, 1월 3일 신임 민주당 주도 의회가 '무단 군사 행동'에 대해 행정부를 즉시 책임추궁할 것이라고 약속했다. (AJ 라이브블로그, 03:30:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286471",
+   "id": "aj:5286471",
+   "ts": "2026-12-29T12:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "12:15",
+   "title_es": "RT: US Secretary of State Rubio to Testify on Cuba Attack",
+   "title_ko": "RT: 루비오 국무장관, 쿠바 공습 관련 상원 청문회 증언 합의",
+   "body_ko": "미국 국무장관 마르코 루비오가 쿠바에 대한 1월 공격과 관련해 상원 외교위원회에 증언하기로 합의했다고 RT가 전했다. 민주당 상원의원 크리스 쿠운스는 루비오 장관에게 1월 27일 증언을 요구하며 트럼프 행정부의 외교 정책 실패에 대한 답변을 촉구했다. 그는 또한 민주당이 다음 주 의회 장악 후 전쟁 권한 결의안을 신속히 추진해 트럼프 대통령의 추가 군사 행동을 제한하겠다고 밝혔다. (RT, 03:15 GMT)",
+   "tag": "미국정치",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "오늘 나는 루비오 국무장관에게 1월 27일 상원 외교위원회에 증언하도록 촉구했다. 트럼프 행정부의 외교 정책 실패에 대한 답변을 요구한다. 미국 국민은 답을 받아야 한다. 기밀 브리핑은 공개 증언을 대체할 수 없다. — 크리스 쿠운스 상원의원(@ChrisCoons), 2026년 12월 29일",
+   "id": "rt:d93beab4348f",
+   "ts": "2026-12-29T12:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "12:10",
+   "title_es": "AJ: Japan confirms all its nationals in Cuba safe after US strikes",
+   "title_ko": "AJ: 일본, 쿠바 내 일본인 전원 안전 확인",
+   "body_ko": "일본의 다카이치 사네에 총리가 미국의 쿠바 공습 이후 쿠바에 체류 중인 약 40명의 일본인 전원이 안전하다고 확인했다고 AJ가 전했다. 다카이치는 X에 올린 글에서 현지에서 일본인들의 행방 파악에 협조한 쿠바 관계자들에게 감사를 표했다. 또한 쿠바에 있는 일본인들에게 예기치 않은 상황에 대비해 주의를 당부했다. 일본 정부는 현재까지 미국의 쿠바 공격을 비난하거나 지지하지 않은 상태다. (AJ 라이브블로그, 03:10:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286434",
+   "id": "aj:5286434",
+   "ts": "2026-12-29T12:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "12:04",
