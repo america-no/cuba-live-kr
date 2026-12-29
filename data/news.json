@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T02:31:35+09:00",
+ "updated": "2026-12-30T02:46:02+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:35",
+   "title_es": "AJ: Cuba condemns ‘totally illegal, unjustified and unprovoked’ US attack",
+   "title_ko": "AJ: 쿠바, ‘전면 불법·정당성·선제’ 미국 공격 규탄",
+   "body_ko": "쿠바의 유엔 사절 구즈만은 미국의 군사 공격을 ‘전면 불법·정당성·선제적 군사 침략’이라고 규탄하고 거부했다고 AJ가 전했다. 구즈만은 ‘미국 정부가 어떠한 국가에 대해서도 책임 없이 침략 행위를 저지르게 해서는 안 된다’며, 이러한 행위가 ‘유엔의 신뢰와 정당성을 훼손한다’고 덧붙였다. 그는 또한 ‘안보리 상임·비상임 회원을 포함한 모든 주권·독립 국가가 이 조직의 회원국이 평화권을 수호하도록 단호히 행동하고 종결을 촉구한다’고 강조했다. (AJ 라이브블로그, 17:35:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288458",
+   "id": "aj:5288458",
+   "ts": "2026-12-30T02:35:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "02:23",
