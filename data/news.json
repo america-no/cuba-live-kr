@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T15:16:03+09:00",
+ "updated": "2026-12-29T15:31:07+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "15:15",
+   "title_es": "AJ: Panama’s Copa Airlines cancels flights to Cuba",
+   "title_ko": "AJ: 코파항공, 쿠바행·귀국편 전면 취소",
+   "body_ko": "파나마에 본사를 둔 코파항공이 월요일과 화요일 아침에 예정됐던 쿠바 왕복 항공편을 전면 취소했다고 AJ가 전했다. 항공사는 X에 '쿠바와의 운항을 일시적으로 중단한다'는 성명을 올리며, 이번 조치는 미국 당국이 섬의 영공에 대한 제한을 발표한 뒤 시행됐다고 밝혔다. 미국 연방항공청(FAA)은 월요일에 공지를 통해 쿠바 영공에 대한 제한을 발표했으며, 화요일 동부시간 9시(그리니치표준시 14시)까지 금지한다는 내용이다. 한편 유럽 당국은 별도로 1월 4일까지 영공 회피를 권고했다. (AJ 라이브블로그, 06:15:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286717",
+   "id": "aj:5286717",
+   "ts": "2026-12-29T15:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "15:00",
