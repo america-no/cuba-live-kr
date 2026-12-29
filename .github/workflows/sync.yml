@@ -2,7 +2,8 @@ name: sync
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # 15분마다 (GitHub 부하에 따라 몇 분 늦을 수 있음)
+    # 15분마다. 정각(:00)은 GitHub 전체 예약이 몰려 지연·누락이 잦아 7분씩 비켜 둔다.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:           # 수동 실행 / 외부 크론 트리거용
     inputs:
       retranslate:
