@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T05:43:42+09:00",
+ "updated": "2026-12-29T11:16:08+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "05:30",
+   "title_es": "AJ: In case you’re just joining us",
+   "title_ko": "AJ: 미국의 대쿠바 공습 이후 주요 반응과 정국 요약",
+   "body_ko": "미겔 디아스카넬 쿠바 대통령은 워싱턴이 쿠바를 ‘말살’하려 한다고 비난하며 자국을 향한 정책이 플로리다주의 소수에 의해 좌우될 수 없다고 밝혔다. 도널드 트럼프 미국 대통령은 이번 공격이 미국 내에서, 특히 히스패닉 커뮤니티에서 ‘매우 인기가 있었다’고 주장하며 이번 공습을 규탄한 에마뉘엘 마크롱 프랑스 대통령을 비판했다. 크리스 라이트 에너지장관은 트럼프의 결정이 ‘미국의 안보에 대한 위협은 용납되지 않을 것’이라는 명확한 메시지를 보낸다고 말했다. 크리스 쿤스 상원의원은 미국의 대쿠바 공습 이후 대통령의 전쟁 권한을 통제하기 위한 법안을 발의하고 신속하게 추진할 계획이라고 밝혔다. 브라질, 콜롬비아, 인도, 영국 등지에서는 미국의 대쿠바 공습에 반대하는 시위가 벌어졌다고 AJ가 전했다. (AJ 라이브블로그, 20:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285799",
+   "id": "aj:5285799",
+   "ts": "2026-12-29T05:30:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
+  },
+  {
+   "time": "05:20",
+   "title_es": "AJ: WATCH: ‘Treacherous attack’: Cuba severs diplomatic ties with US",
+   "title_ko": "AJ: 브루노 로드리게스 외교장관: '미국과 단교하고 이민자 송환 항공편 중단한다'",
+   "body_ko": "브루노 로드리게스 쿠바 외교장관이 미국의 공습 이후 쿠바 지도자들은 쿠바를 떠나지 않고 이곳에서 싸우고 필요하다면 여기서 죽을 것이라고 밝혔다고 AJ가 전했다. 쿠바 정부는 워싱턴과의 외교 관계를 단절하고 이민자 송환 항공편 운항을 중단했다. (AJ 라이브블로그, 20:20:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba#update-5285809",
+   "id": "aj:5285809",
+   "ts": "2026-12-29T05:20:00+09:00",
+   "model": "gemini:gemini-3.5-flash-lite"
   },
   {
    "time": "05:10",
