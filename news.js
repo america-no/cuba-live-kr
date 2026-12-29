@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T14:46:02+09:00",
+ "updated": "2026-12-29T15:01:13+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "14:50",
+   "title_es": "AJ: What do the US strikes on Cuba mean for Washington’s ties with Beijing?",
+   "title_ko": "AJ: 미국 쿠바 공습, 베이징·워싱턴 관계 악화 우려",
+   "body_ko": "미국 군이 쿠바를 공습하면서 중국과 워싱턴 간 관계가 심각히 악화될 것이라고 AJ가 전했다. 양국은 최근 무역 휴전을 6개월 연장했지만, 베이징은 미국의 기술 제한을 자국 이익에 대한 직접적인 위협으로 보고 있다. 따라서 미국의 기술 제재가 쿠바 공습보다 양국 관계에 더 큰 손상을 줄 것으로 분석됐다. (AJ 라이브블로그, 05:50:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286601",
+   "id": "aj:5286601",
+   "ts": "2026-12-29T14:50:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "14:40",
