@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T01:46:32+09:00",
+ "updated": "2026-12-30T02:01:14+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "01:55",
+   "title_es": "AJ: Cuban weapons arsenal includes ‘one-way suicide attack drones’: US envoy",
+   "title_ko": "AJ: 미국 특사, 쿠바 무기고에 ‘일방향 자살 공격 드론’ 포함 지적",
+   "body_ko": "워츠는 쿠바 대표와 대화에서 ‘일방향 자살 공격 드론, 수중·지상·공중 미사일을 우리 해안 바로 옆에서 개발할 이유는 없다’고 주장했다. 그는 ‘그 공격 능력은 자메이카, 도미니카공화국, 바하마를 겨냥한 것인가’라며 의문을 제기했다. 또한 지속되는 봉쇄 선전에도 불구하고, 그는 총회와 다른 자리에서 보여준 바와 같이 고가의 사치품과 군사 장비 부품은 봉쇄 대상이 아니라고 강조했다고 AJ가 전했다. (AJ 라이브블로그, 16:55:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288305",
+   "id": "aj:5288305",
+   "ts": "2026-12-30T01:55:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "01:45",
+   "title_es": "AJ: Cuba warned about US displeasure with its military facilities, Watlz says",
+   "title_ko": "AJ: 워츠, 쿠바에 군사시설 경고…미국 불만 표명",
+   "body_ko": "워츠는 이사회에 인포그래픽을 제시하며 쿠바가 군사시설에 대해 미국의 불만을 반복적으로 경고받았지만 작업을 지속했다고 AJ가 전했다. 그는 해당 드론 시설이 항로와 매우 가까워 수천 척의 선박이 매달 통과한다며, 이번 일요일 아침에는 10척의 탱커와 미국 LNG 수출의 94%, 유럽 수입의 50%가 아바나 항구의 그 시설 몇십 마일 이내를 흐른다고 설명했다. (AJ 라이브블로그, 16:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288267",
+   "id": "aj:5288267",
+   "ts": "2026-12-30T01:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "01:37",
