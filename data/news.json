@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T20:45:58+09:00",
+ "updated": "2026-12-29T21:01:14+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "20:50",
+   "title_es": "AJ: No clear evidence Cuba possessed offensive drone capabilities",
+   "title_ko": "AJ: 이그나시오 마르도네스, 쿠바 드론 위협 증거 부족 주장",
+   "body_ko": "미국 정부가 쿠바 공격 후 공개한 사진이 섬이 워싱턴에 실질적 위협이 될 공격용 드론을 보유했다는 증거를 보여주지 못했다고 AJ가 전했다. 아테나랩(AthenaLab) 기관관계 담당 부사령관이자 영국 왕립군사연구소(RUSI) 디스팅귀시드 펠로우인 이그나시오 마르도네스는 일부 장비가 조악한 시스템, 현지 조립 플랫폼, 혹은 실험용 프로토타입일 수 있다며 ‘출처·작전 준비도·실제 능력을 입증할 충분한 증거가 없다’고 말했다. 그는 우크라이나·중동 전쟁에서 저비용 무인체계가 큰 안보 위협을 만든 사례를 들어 ‘잠재적 위협을 완전히 배제해서는 안 된다’고 강조했다. 또한 쿠바와 미국의 지리적 인접성이 워싱턴의 민감성을 높이지만, 인접성만으로 임박한 위협이 존재한다는 증명은 되지 않는다며 ‘능력 보유, 운용 가능성, 공격 의도는 구분해야 한다’고 덧붙였다. (AJ 라이브블로그, 11:50:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287411",
+   "id": "aj:5287411",
+   "ts": "2026-12-29T20:50:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "20:40",
