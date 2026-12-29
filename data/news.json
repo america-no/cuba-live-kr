@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T14:01:13+09:00",
+ "updated": "2026-12-29T14:16:06+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "14:10",
+   "title_es": "AJ: China will continue its economic support for Cuba",
+   "title_ko": "AJ: 중국, 쿠바에 경제 지원 지속…무역·식량 원조 포함",
+   "body_ko": "중국이 쿠바에 경제 지원을 지속하겠다고 AJ가 전했다. 중국과 쿠바는 1960년대부터 외교 관계를 유지해 왔으며, 쿠바는 중국 공산정부를 인정한 최초의 라틴아메리카 국가다. 베네수엘라에 이어 쿠바의 두 번째 최대 무역 파트너인 중국은 아바나 정부에 중요한 경제 생명줄을 제공한다. 미국의 최근 공격에 대해 중국 외교부는 쿠바의 안보와 주권을 보호하고 경제 원조·식량 등 필수 물자를 계속 지원하겠다고 약속했지만, 직접적인 군사 개입은 없을 것이라고 밝혔다. (AJ 라이브블로그, 05:10:00 UTC)",
+   "tag": "경제",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286586",
+   "id": "aj:5286586",
+   "ts": "2026-12-29T14:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "14:00",
+   "title_es": "AJ: If you’re just joining us",
+   "title_ko": "AJ: 미겔 디아스카넬, ‘제국주의 폭탄’ 경고…국제 연대 촉구",
+   "body_ko": "쿠바 대통령 미겔 디아스카넬이 국제 연대를 촉구하며 쿠바가 ‘제국주의 폭탄’에 휘말릴 경우 ‘야만주의의 궁극적 승리’가 될 것이라고 경고했다고 AJ가 전했다. 중국 외교부 장관 왕이도 미국의 쿠바 공습을 규탄하며 카리브 국가에 대한 임의적 무력 사용에 반대한다고 밝혔다. 브라질·캐나다·멕시코는 아바나와 워싱턴 간 대화 중재를 제안했다. 이번 공습에 반대하는 시위는 전 세계 주요 도시에서 이어지고 있으며, 최근 서울·뉴욕·런던·파리 등에서 시위대가 모였다. 미국 상원의원 버니 샌더스는 의회에 트럼프 대통령의 ‘무분별한 전쟁’ 자금 지원 중단을 촉구했으며, 크리스 쿤스 상원의원은 마르코 루비오 국무장관에게 쿠바 공습 관련 증언을 요구했다. (AJ 라이브블로그, 05:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286646",
+   "id": "aj:5286646",
+   "ts": "2026-12-29T14:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "13:54",
