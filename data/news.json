@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T00:46:05+09:00",
+ "updated": "2026-12-30T01:01:19+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,42 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:55",
+   "title_es": "AJ: Columbia professor urges UN Security Council to approve resolution to end US attacks",
+   "title_ko": "AJ: 컬럼비아 교수, UN 안보리 '미국 공격 종식 결의' 촉구",
+   "body_ko": "컬럼비아 대학교 경제학자이자 교수인 제프리 삭스 교수가 UN 안보리 결의 초안을 제시했다고 AJ가 전했다. 삭스는 이번 연설에서 ‘안보리는 지금까지 미국 공격의 불법성을 인정하지 않아 스스로 위험에 처해 있다’며, 결의안이 ‘미국의 공격, 연료 봉쇄 및 일방적 제재의 즉각적인 중단’을 요구해야 한다고 강조했다. 또한 미국이 결의를 거부할 경우 안보리가 이를 총회에 회부해야 한다고 제안했다. 그는 월요일 실시된 YouGov 여론조사에서 미국 주민 52%가 쿠바에 대한 공격을 반대하고 26%만이 찬성한다고 인용했다. (AJ 라이브블로그, 15:55:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288134",
+   "id": "aj:5288134",
+   "ts": "2026-12-30T00:55:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "00:49",
+   "title_es": "AJ: ‘No justification’ for US attack on Cuba, says Russia",
+   "title_ko": "AJ: 러시아: '미국 쿠바 공격, 정당화 불가'",
+   "body_ko": "러시아가 유엔 안보리(UNSC)에 발언을 시작했다고 AJ가 전했다. 바실리 네벤자 러시아 연합 대표는 미국이 ‘임의로 직접 위협이 될 수 있다고 판단한’ 시설을 목표로 삼았다며, ‘이 사전 계획된 전면적이고 전혀 정당화될 수 없는 불법적인 무력 사용을 강력히 규탄한다’고 말했다. 그는 ‘쿠바는 미국에 대한 공격용 공격 무기를 개발하거나 획득한 바 없으며, 백악관이 그런 계획을 입증하지 못한 점이 아이러니하다’고 주장했다. 네벤자는 미국의 쿠바 공습에 관한 유엔 안보리 긴급회의에 참석했다. (AJ 라이브블로그, 15:49:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288015",
+   "id": "aj:5288015",
+   "ts": "2026-12-30T00:49:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "00:45",
+   "title_es": "AJ: US military action in Cuba unlikely driven by nickel and cobalt, expert says",
+   "title_ko": "AJ: 전문가: '미국 쿠바 군사행동, 니켈·코발트 때문 아니다'",
+   "body_ko": "그라셀린 바스카란 CSIS(전략문제연구소) 핵심 광물 안보 프로그램 책임자가 쿠바의 핵심 광물이 미국의 쿠바 군사행동 주요 동기가 아니라는 견해를 밝혔다고 AJ가 전했다. 바스카란은 미국이 이들 자원에 대한 신뢰할 만한 접근성을 가지고 있다며 2013년 아이오와주에서 코발트 광산을 개설했지만 ‘경제성이 없었다’는 이유로 폐쇄했다고 전했다. 또한 제2차 세계대전·한국전쟁 당시 미국이 쿠바에 니켈 채굴·가공에 투자해 ‘따뜻한 광물 관계’를 유지했지만, 피델 카스트로가 광산 부문을 국유화하면서 그 혜택이 크게 감소했다고 덧붙였다. 쿠바는 니켈·코발트 등 풍부한 광물 자원을 보유하고 있으나, 노후 인프라와 미국 제재로 인한 투자 부족이 경제 전반에 미치는 효과를 제한하고 있다고 설명했다. (AJ 라이브블로그, 15:45:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287936",
+   "id": "aj:5287936",
+   "ts": "2026-12-30T00:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "00:35",
