@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T00:16:24+09:00",
+ "updated": "2026-12-30T00:31:10+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:15",
+   "title_es": "AJ: Cuban strikes to dominate Shield of the Americas dinner",
+   "title_ko": "AJ: 대통령·루비오, 쿠바 공습 논의…‘Shield of the Americas’ 만찬",
+   "body_ko": "미국 대통령이 플로리다주 팜비치에서 현지 시각 약 23시(GMT) 열리는 ‘Shield of the Americas’ 만찬에 참석한다. 마르코 루비오 국무장관도 동행하며, 쿠바에서의 공습에 대한 파트너들의 입장이 엇갈리고 있다. 원래 마약 카르텔 관련 안보·경제 문제를 논의할 예정이었지만, 이번 만찬은 쿠바 공습이 주요 의제로 장악될 전망이다. 만찬은 언론에 폐쇄됐으며, 캐나다·브라질·멕시코는 참석하지 않는다. 이들 국가는 월요일 늦게 성명을 내어 이번 공습에 깊은 우려를 표하고 미국에 추가 군사 행동을 자제할 것을 촉구했다고 AJ가 전했다. (AJ 라이브블로그, 15:15:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287692",
+   "id": "aj:5287692",
+   "ts": "2026-12-30T00:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "00:00",
