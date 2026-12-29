@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T03:16:04+09:00",
+ "updated": "2026-12-30T03:31:41+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:20",
+   "title_es": "AJ: FAA extends Cuban airspace ban, citing military risks after US attacks",
+   "title_ko": "AJ: FAA, 쿠바 영공 금지 연장…군사 위험 이유",
+   "body_ko": "미국 연방항공청(FAA)이 쿠바 영공에 대한 비행 금지를 화요일 오후 7시(동부표준시)까지 연장했다고 AJ가 전했다. FAA는 지속되는 군사 활동으로 인한 안전 위험을 이유로 들었다. 미국의 쿠바 공격 이후 FAA와 유럽연합 항공안전청(EASA)은 미국 항공사에 아바나 지역 비행을 자제하도록 요청했으며, EU 항공 규제기관은 유럽 항공사에 1월 4일까지 쿠바 영공을 피하라고 권고했다. (AJ 라이브블로그, 18:20:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287972",
+   "id": "aj:5287972",
+   "ts": "2026-12-30T03:20:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "03:05",
