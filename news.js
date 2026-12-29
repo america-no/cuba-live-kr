@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T22:46:06+09:00",
+ "updated": "2026-12-29T23:01:13+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:45",
+   "title_es": "AJ: UNSC to hold emergency meeting on Cuba",
+   "title_ko": "AJ: UN 안보리, 쿠바 공습 긴급회의 소집",
+   "body_ko": "유엔 안전보장이사회가 최근 미국의 쿠바 공격을 두고 러시아와 중국의 요청에 따라 긴급회의를 소집한다”고 AJ가 전했다. 회의는 유엔 일정에 명시돼 있으며, GMT 기준 15시 시작한다. (AJ 라이브블로그, 13:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287590",
+   "id": "aj:5287590",
+   "ts": "2026-12-29T22:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "22:30",
