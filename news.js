@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T20:15:59+09:00",
+ "updated": "2026-12-29T20:31:16+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "20:30",
+   "title_es": "AJ: Miami airport says flight cancellations, delays expected",
+   "title_ko": "AJ: 마이애미 국제공항, 쿠바 사태로 항공편 지연·취소 예상",
+   "body_ko": "마이애미 국제공항은 쿠바 상황을 ‘적극 모니터링’하고 있다고 AJ가 전했다. 공항 홈페이지 여행 안내에 ‘카리브해를 오가는 승객은 항공편 지연, 일정 변경 또는 취소가 발생할 수 있다’고 덧붙였다. (AJ 라이브블로그, 11:30:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287350",
+   "id": "aj:5287350",
+   "ts": "2026-12-29T20:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "20:15",
+   "title_es": "AJ: Palestine expresses ‘solidarity’ with Cuba after US strikes",
+   "title_ko": "AJ: 팔레스타인 외교부, 쿠바에 연대 표명",
+   "body_ko": "팔레스타인 외교부는 미국의 쿠바 공습 이후 쿠바에 연대를 표명했다고 AJ가 전했다. 성명에서 ‘팔레스타인 국가는 쿠바 공화국이 팔레스타인 국민과 정당한 국가권리를 지속적으로 지원해 온 역사적이고 확고한 입장에 깊은 감사를 표한다’며 양국 간 우정과 연대의 유대에 자부심을 드러냈다. 또한 ‘주권과 독립은 존중되어야 하며 국제법과 유엔 헌장의 원칙이 지켜져야 한다’고 강조했다. (AJ 라이브블로그, 11:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287191",
+   "id": "aj:5287191",
+   "ts": "2026-12-29T20:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "20:00",
