@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T13:01:15+09:00",
+ "updated": "2026-12-29T13:16:40+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,67 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "13:10",
+   "title_es": "AJ: Hundreds in Paris protest against US strikes on Cuba",
+   "title_ko": "AJ: 파리 수백명, 미국 쿠바 공습에 항의 시위",
+   "body_ko": "수백 명이 파리 중심 플라스 드 라 레뻬블리크에 모여 쿠바 국기를 흔들며 쿠바 국민에 대한 연대를 표명했다고 AJ가 전했다. 참석자들은 미국이 쿠바를 공격하기로 결정한 것에 크게 분노했으며, 한 여성은 'US go home'이라는 문구가 적힌 팻말을 들고 있었다. 프랑스 전 정치 스펙트럼의 정치인들이 미국의 쿠바 공습을 규탄했으며, 에마뉘엘 마크롱 대통령은 이를 '국제법의 중대한 위반'이라고 밝혔다. 극우·극좌·중도 모두 같은 입장을 보였고, 프랑스 외교부는 모든 측에 긴장을 완화할 것을 촉구하며 향후 상황에 대한 우려를 표했다. — AJ가 전했다 (AJ 라이브블로그, 04:10:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286534",
+   "id": "aj:5286534",
+   "ts": "2026-12-29T13:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "13:09",
+   "title_es": "RT: US Secretary of State Rubio says no evidence needed for Cuba attack",
+   "title_ko": "RT: 마르코 루비오 미국 국무장관, '위협 증거 없어도 쿠바 공격 정당화'",
+   "body_ko": "미국 국무장관 마르코 루비오가 의회 지도자들에게 워싱턴은 쿠바에 대한 공격을 정당화하기 위해 임박한 위협 증거가 필요하지 않다고 말했다고 ABC 뉴스가 다수의 정보를 입수한 소식통을 인용해 전했다. 트럼프 행정부 관계자들은 의원들과의 논의 중 아바나가 미국에 대한 임박한 공격을 준비하고 있지 않다는 점을 인정한 것으로 알려졌다. 양당 의원들은 쿠바의 드론이 미국 본토에 도달할 수 있는지 여부조차 충분히 브리핑받지 못했다고 불만을 제기했다. — RT가 전했다 (RT, 04:09 GMT)",
+   "tag": "미국정부",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:5a4be1709353",
+   "ts": "2026-12-29T13:09:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "13:00",
+   "title_es": "AJ: Trump wants a Delcy Rodriguez-like leader in Cuba, ‘not a full-scale invasion’",
+   "title_ko": "AJ: 트럼프, 쿠바에 딜시 로드리게스식 지도자 원해 전면 침공은 배제",
+   "body_ko": "CNQ Global Advisors 대표 매튜 크로에닉은 미국이 아르헨티나의 딜시 로드리게스처럼 워싱턴의 요구에 더 순응하는 쿠바 지도자를 원한다며 전면 침공은 배제하고 있다고 밝혔다. 그는 2020년 이란 장군 소레미니 사살, 마두로 대통령 납치, 그리고 이번 쿠바 공습이 모두 연말 연시 시기에 일어난 점을 들어 트럼프가 마라라고에서 할 일이 없어 군사 작전을 구상한다는 분석을 제시했다. 또한 민주당이 의회 다수당이 되면 감시를 강화하겠지만, 대통령의 외교·국방 전반에 대한 광범위한 권한이 억제하기 어렵다고 덧붙였다. AJ가 전했다 (AJ 라이브블로그, 04:00:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286424",
+   "id": "aj:5286424",
+   "ts": "2026-12-29T13:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "12:52",
+   "title_es": "En fotos, el mundo contra el ataque de EEUU: “¡Manos fuera de Cuba!”",
+   "title_ko": "전 세계, 미국 쿠바 공격에 맞선 연대 시위 확대",
+   "body_ko": "미국의 군사 공격에 대한 연대와 규탄 시위가 월요일 전 세계 여러 도시에서 열렸다. 유럽에서는 베를린·파리·로마·마드리드·런던·이스탄불·아테네·테살로니키·스톡홀름 등과 프랑스·이탈리아의 여러 도시에서 시위가 있었으며, 아메리카에서는 보고타·파나마시티·브라질리아·뉴욕·푸에르토리코 산후안에서도 모였다. 참가자들은 쿠바 국기와 ‘¡Manos fuera de Cuba!’·‘¡Cuba no está sola!’ 문구가 적힌 현수막을 흔들었다. 파리에서는 수백 명이 플라스 데 라 레뿔리크에 모였고, 로마에서는 1천 명 이상이 미국 대사관 앞에 모였으며, 아테네와 테살로니키에서도 각각 약 1,500명이 시위에 참여했다. (쿠바 현지 12월 28일 23:52)",
+   "tag": "시민사회",
+   "src": "cubadebate",
+   "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/#minuto-2352",
+   "id": "cd:2036805",
+   "ts": "2026-12-29T12:52:39+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "12:52",
+   "title_es": "RT: Protests against US attack on Cuba reach Australia",
+   "title_ko": "RT: 호주 브리즈번, 미국 쿠바 공격 반대 시위 150명 모여",
+   "body_ko": "미국의 쿠바 공격에 반대하는 시위가 다섯 번째 대륙까지 확대돼 호주 브리즈번 킹 조지 광장에 약 150명이 모였다. 호주 쿠바 우호협회는 시드니·캔버라 등 전국에서 추가 집회를 열어 워싱턴의 쿠바 침략 중단을 정부가 요구할 것을 촉구했다. RT가 전했다 (RT, 03:52 GMT)",
+   "tag": "시민사회",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "브리즈번(메안진)에서 즉석 집회. 쿠바의 자랑스러운 혁명 인민과 영원히 연대한다. 미국은 집에 가라, AUKUS를 끝내고 파인갭을 지금 닫아라 https://t.co/EJK4ed6GLe — Kalvan🔻🟥 (@kalvan1917), 2026년 12월 29일",
+   "id": "rt:75722b92dd3a",
+   "ts": "2026-12-29T12:52:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "12:50",
