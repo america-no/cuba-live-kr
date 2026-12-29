@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T17:46:25+09:00",
+ "updated": "2026-12-29T18:02:15+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:50",
+   "title_es": "AJ: US attack on Cuba ‘unlawful’ under international law",
+   "title_ko": "AJ: 알렉시스 베르그-로드리게스, 미국 쿠바 공격 ‘국제법 위반’",
+   "body_ko": "알렉시스 베르그-로드리게스(UNU-CRIS 부연구원)는 예방적 군사 공격은 국제법, 특히 국제공법과 유엔 헌장에 위배되는 불법 행위라고 AJ가 전했다. 그는 쿠바군이 비례적이고 유엔 헌장에 부합한다면 자위권을 행사할 수 있지만, 물자·운용 한계로 전쟁이 소모전 형태가 될 것이라고 설명했다. 또한 미국의 군사 우위가 작전 목표 달성은 가능해도 쿠바 경제 구조적 문제 해결이나 정치 전환을 보장하지 못한다며, 전쟁 시 쿠바 주민이 직접적인 피해를 감당하게 될 것이라고 덧붙였다. (AJ 라이브블로그, 08:50:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287059",
+   "id": "aj:5287059",
+   "ts": "2026-12-29T17:50:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "17:40",
