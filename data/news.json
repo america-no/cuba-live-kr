@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T17:01:34+09:00",
+ "updated": "2026-12-29T17:18:28+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:00",
+   "title_es": "AJ: Photos: Demonstrators gather outside US embassies around the world",
+   "title_ko": "AJ: 시위대, 전 세계 미국 대사관 앞에 모여 쿠바 국기 휘날리며 시위",
+   "body_ko": "시위대가 브라질리아, 파리, 로마, 이스탄불, 도쿄, 퍼스 등 전 세계 미국 대사관 및 영사관 앞에 모여 쿠바 국기를 흔들고 플레어를 밝히며 미국 상징물을 불태웠다고 AJ가 전했다. (AJ 라이브블로그, 08:00:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286984",
+   "id": "aj:5286984",
+   "ts": "2026-12-29T17:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "16:45",
