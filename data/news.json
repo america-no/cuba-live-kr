@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T18:45:10+09:00",
+ "updated": "2026-12-29T19:03:50+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "18:45",
+   "title_es": "AJ: Iranian foreign minister says US ‘real source of threats’ to international peace",
+   "title_ko": "AJ: 이란 외무장관, 미국을 국제 평화 위협의 실체라 비난",
+   "body_ko": "이란 외무장관 아라그치가 미국의 쿠바 공격을 ‘국제 규정과 국제법을 모두 위반한 불법 행위’라고 비난했다고 AJ가 전했다. 아라그치는 텔레그램 채널에 올린 성명에서 ‘국제 사회는 위협의 진정한 근원이 미국임을 인정해야 한다’고 강조했다. (AJ 라이브블로그, 09:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287155",
+   "id": "aj:5287155",
+   "ts": "2026-12-29T18:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "18:30",
