@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T03:46:08+09:00",
+ "updated": "2026-12-30T04:01:26+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:45",
+   "title_es": "AJ: More than 100 US-based experts call US attacks ‘straightforwardly illegal’",
+   "title_ko": "AJ: 100명 이상 미국 기반 국제법 전문가, 미국 쿠바 공습 ‘직접 불법’ 규정",
+   "body_ko": "100명 이상 미국 거주 국제법 전문가들이 미국의 쿠바 군사 행동에 대해 ‘깊은 우려’를 표한다는 내용의 서한에 서명했다고 AJ가 전했다. 이들은 하바나에 대한 공격을 유엔 헌장 위반·‘명백히 불법’인 침략 행위라고 규정했다. 트럼프 행정부가 월요일에 쿠바가 ‘공격용 드론·미사일 프로그램’을 보유·개발하고 있다며 제기한 주장에는 ‘진행 중이거나 임박한 무력 공격을 시사하거나 주장하는 근거가 전혀 없다’는 점을 서한이 지적했다. 또한 ‘한 국가가 다른 국가에 사용할 수 있는 무기를 보유·개발했다는 사실만으로는 군사 행동의 법적 근거가 되지 않는다’고 덧붙였다. 마지막으로 이들은 미국 의회와 영향력 있는 모든 이들에게 ‘긴급히 미국이 추가 침략 행위를 자제하도록’ 촉구했다. (AJ 라이브블로그, 18:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288562",
+   "id": "aj:5288562",
+   "ts": "2026-12-30T03:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "03:30",
