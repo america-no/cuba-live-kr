@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T16:45:55+09:00",
+ "updated": "2026-12-29T17:01:34+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "16:45",
+   "title_es": "AJ: ‘You feel like you’re going to lose your life’: Havana residents voice shock",
+   "title_ko": "AJ: 아바나 주민, '생명이 위협받는다' 충격 호소",
+   "body_ko": "아바나 주민 로이다 파본은 미국 공습이 인근 산업 시설과 해군 조선소를 폭격했을 때 집에 있었다고 AJ가 전했다. 파본은 '그 순간, 내 생명이 사라질 것 같은 느낌이 들었다. 폭발이 연이어 일어나고 나는 끝이라고 생각했다. 나는 죽을 것 같다'고 말했다. 이어 '절대 이런 일을 살아남을 거라고는 생각하지 못했다'고 덧붙였다. 또 다른 주민은 '왜 우리를 공격하나요? 물도 없고 전기도 없고 석유도 없다. 아무것도 없다'며 충격을 토로했다. (AJ 라이브블로그, 07:45:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286920",
+   "id": "aj:5286920",
+   "ts": "2026-12-29T16:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "16:30",
