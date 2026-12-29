@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T16:31:26+09:00",
+ "updated": "2026-12-29T16:45:55+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "16:30",
+   "title_es": "AJ: Iran’s Ghalibaf says US seeks to impose ‘law of the jungle’ after Cuba strikes",
+   "title_ko": "AJ: 이란 하레바프 의장, ‘미국 정글법 적용 시도’ 비판",
+   "body_ko": "이란 의회 의장 겸 테헤란·미국 회담 담당자인 모하마드 바그르 갈리바프는 미국의 쿠바에 대한 군사 공격이 다시 한 번 워싱턴이 국제법 원칙과 국가 주권을 무시하고 있다고 주장했다고 AJ가 전했다. 그는 국영 매체 인용 발언에서 미국이 다른 국가에 자신의 의지를 강요하고 국제 관계에 ‘정글의 법칙’을 적용하려 한다고 말했다. 갈리바프는 미국의 쿠바 침공을 강력히 규탄하며, 각국이 미국 행동에 맞서고 쿠바의 불가침 자위권을 재확인할 것을 촉구했다. (AJ 라이브블로그, 07:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286900",
+   "id": "aj:5286900",
+   "ts": "2026-12-29T16:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "16:15",
