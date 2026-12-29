@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T13:31:06+09:00",
+ "updated": "2026-12-29T13:46:01+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,43 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "13:40",
+   "title_es": "AJ: Indonesia urges restraint, calls for protection of civilians",
+   "title_ko": "AJ: 인도네시아 외교부, 쿠바 사태에 자제 촉구·민간인 보호 강조",
+   "body_ko": "인도네시아 외교부는 쿠바 사태가 지역 및 국제 평화와 안정을 해칠 수 있다며 우려를 표명했고, 유엔 헌장과 국제법의 근본 원칙인 주권과 영토 보전 존중을 강조했다. 또한 국제 인도법, 특히 민간인 보호를 반드시 이행해야 한다고 밝혔다. 외교부는 모든 당사자에게 추가적인 격화를 방지하도록 자제를 촉구했으며, 쿠바에 체류 중인 41명의 인도네시아 국민은 모두 안전하다고 전했다. AJ가 전했다. (AJ 라이브블로그, 04:40:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286623",
+   "id": "aj:5286623",
+   "ts": "2026-12-29T13:40:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "13:38",
+   "title_es": "RT: US diplomats may have 72-96 hours to close the embassy in Havana",
+   "title_ko": "RT: 미국 외교관, 아바나 대사관 폐쇄 72~96시간 내에 진행될 수도",
+   "body_ko": "Fox News 특파원 루카스 톰린슨이 익명 관계자를 인용해 미국 외교관들이 72시간에서 96시간 사이에 아바나 주재 미국 대사관을 폐쇄하고 쿠바를 떠날 수 있다고 보도했다고 RT가 전했다. 상업 항공편이 중단된 상황에서 미국군이 명령이 내려지면 외교 인원을 대피시킬 준비가 되어 있다. 아바나는 아직 공식적인 출국 기한을 밝히지 않았다. (RT, 04:38 GMT)",
+   "tag": "미국정부",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "x_post": "쿠바가 미국과의 외교 관계를 차단한 이후, 미국 외교관들은 72-96시간 안에 아바나 주재 미국 대사관을 폐쇄하고 떠나야 할 수도 있다. “하지만 상업 항공편이 없으니 직접 데려가야 할지도 모른다.” 미국군이 명령이 있으면 대피를 준비하고 있다. — 루카스 톰린슨(@LucasFoxNews), 2026년 12월 29일",
+   "id": "rt:d30736968057",
+   "ts": "2026-12-29T13:38:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "13:30",
+   "title_es": "AJ: China condemns US’s ‘arbitrary use of force’ against Cuba",
+   "title_ko": "AJ: 중국 외교부 장관 왕이, 미국의 쿠바에 대한 임의적 무력 사용 규탄",
+   "body_ko": "중국 외교부 장관 왕이(외교부 장관)가 오늘 아침 베이징 세미나에서 미국이 쿠바에 대해 임의적으로 무력을 사용하는 것을 반대한다며, 모든 미국의 쿠바에 대한 행동을 규탄하고, 핫스팟 사안의 평화적·정치적 해결을 지속적으로 촉구했다고 AJ가 전했다. 중국 외교부는 지난밤에도 같은 입장을 발표했으며, 쿠바의 동맹국인 중국과 러시아가 ‘국제법의 명백한 위반’이라 규정하고 유엔 안전보장이사회 긴급회의 소집을 공동 요청한 것으로 알려졌다. (AJ 라이브블로그, 04:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286567",
+   "id": "aj:5286567",
+   "ts": "2026-12-29T13:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "13:22",
