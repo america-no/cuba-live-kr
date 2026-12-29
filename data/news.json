@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T23:31:38+09:00",
+ "updated": "2026-12-30T00:01:21+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:45",
+   "title_es": "AJ: FIFA to keep Miami as Women’s Champions Cup venue despite regional tensions: UK media outlet",
+   "title_ko": "AJ: FIFA, 미아미 여성 챔피언스컵 개최 고수…지역 긴장에도 이동 안한다",
+   "body_ko": "FIFA가 미국 쿠바 공습 이후 지역 긴장이 고조된 상황에서도 다음 달 미아미에서 열리는 여성 챔피언스컵을 옮길 계획이 없다고 영국 프레스 어소시에이션(PA)이 전했다. 이 대회는 1월 26일부터 31일까지 쿠바에서 약 400km 떨어진 미아미의 누 스타디움에서 4개 팀이 경쟁한다. PA는 경기장이 도시의 주요 국제공항과 인접해 있음에도 이동 의사가 없다고 전했다. FIFA는 이 보도에 대해 별다른 논평을 하지 않았다. (AJ 라이브블로그, 14:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287742",
+   "id": "aj:5287742",
+   "ts": "2026-12-29T23:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "23:30",
