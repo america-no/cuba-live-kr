@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T03:01:14+09:00",
+ "updated": "2026-12-30T03:16:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:05",
+   "title_es": "AJ: What was said at the UN?",
+   "title_ko": "AJ: UN 안보리 비상회의 — 각국 대표들 '미국 쿠바 공격 비난'",
+   "body_ko": "UN 안보리 비상회의에서 쿠바 대표는 미국의 쿠바에 대한 공격을 '전면적으로 불법적이고 정당성 없으며 선제적이지 않은 군사 침략'이라고 규탄하고 거부했다고 AJ가 전했다. 미국 유엔 대사 마이크 월츠는 안보리 앞에서 트럼프 대통령이 쿠바를 공격한 것은 '그의 의무'였으며 미국은 자국 해안 근처에 공격 무기가 배치되는 것을 허용할 수 없다고 말했다. 영국 대사 사라 맥인토시는 미국의 쿠바 공격에 대해 평화적 해결을 촉구하며 군사적으로는 해결될 수 없다고 강조했다. 파나마 대사 엘로이 알파로 데 알바는 미국 공격이 라틴아메리카와 카리브해 지역의 평화와 안보에 '심각한 위험'을 초래한다고 경고했다. 중국 대사 푸 총은 미국이 '대화와 협력의 올바른 길'로 돌아가 쿠바에 대한 추가 공격을 자제할 것을 요구했다. 러시아 대사 바실리 네벤지아는 미국이 시설을 '임의로 직접 위협이 될 수 있다고 판단한' 것으로 목표를 삼았다고 비판했다. 유엔 사무총장 안토니우 구테흐스 사무총장은 이번 공격을 국제법 위반이라고 규탄했다. (AJ 라이브블로그, 18:05:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288492",
+   "id": "aj:5288492",
+   "ts": "2026-12-30T03:05:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "02:50",
