@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T14:16:06+09:00",
+ "updated": "2026-12-29T14:31:07+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "14:20",
+   "title_es": "AJ: Experts say US strike on Cuba violates domestic and international law",
+   "title_ko": "AJ: 전문가들, 쿠바 공습이 국내·국제법 위반 주장",
+   "body_ko": "전문가인 전 미국 국무부 변호사이자 국제위기그룹 수석 고문인 브라이언 피누케인에 따르면, 미국 헌법상 전쟁 선언은 의회만의 권한이며 대통령은 제한적인 군사 행동 승인 권한만 갖는다. 그는 '미국에 대한 갑작스러운 공격이나 임박한 위협은 없었다'며 '단순히 무기나 군사 능력을 보유한 것만으로는 즉각적인 위협으로 보지 않는다'고 말했다. 피누케인은 자위권이 '미국을 향해 발사 준비 중인 미사일이나 국경에 군대가 집결하는 등 임박한 무력 공격 위협'에만 적용될 수 있다고 지적했지만, 쿠바 상황은 그러한 시나리오와 다르다고 덧붙였다. AJ가 전했다. (AJ 라이브블로그, 05:20:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286656",
+   "id": "aj:5286656",
+   "ts": "2026-12-29T14:20:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "14:10",
