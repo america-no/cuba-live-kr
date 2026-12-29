@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T04:16:02+09:00",
+ "updated": "2026-12-30T04:31:06+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "04:15",
+   "title_es": "AJ: Seven opposition figures detained in Cuba since US attack, activist groups say",
+   "title_ko": "AJ: 쿠바 당국, 미국 공격 이후 야권 인사 7명 구금",
+   "body_ko": "쿠바 당국이 미국의 쿠바 공격 이후 최소 7명의 야권 인사를 구금했다고 AJ가 전했다. 마이애미에 본부를 둔 NGO 쿠블렉스와 멕시코에 기반을 둔 ‘자스티시아 11J’가 월요일부터 구금 사례를 기록해 왔으며, 그 중에는 저명한 반체제 인사 마누엘 쿠에스타도 포함돼 있다. (AJ 라이브블로그, 19:15:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288587",
+   "id": "aj:5288587",
+   "ts": "2026-12-30T04:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "04:00",
