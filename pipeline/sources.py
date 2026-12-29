@@ -213,6 +213,10 @@ def parse_rt(url: str, html: str | None = None) -> tuple[list[Entry], str]:
         if not text and not posts:
             continue
         digest = hashlib.sha1(f"{ts:%Y%m%d%H%M}|{text[:40]}".encode()).hexdigest()[:12]
+        # id 는 위 계산값을 유지(바꾸면 처리한 항목이 재번역됨). 표시용 시각만 보정: 미래로 계산된 경우
+        # (기사 발행 시각보다 이른 초기 업데이트) 하루 앞당긴다.
+        if ts > datetime.now(timezone.utc) + timedelta(minutes=10):
+            ts -= timedelta(days=1)
         out.append(Entry(
             id=f"rt:{digest}", src="rt", published=ts, headline="", text=text, url=url,
             src_time=f"{ts:%H:%M} GMT", posts=posts,

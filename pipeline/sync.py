@@ -79,6 +79,8 @@ def collect(cfg: dict) -> tuple[list[S.Entry], dict, int]:
                 failed += 1
                 log(f"[rt] 실패 {url}: {ex}")
 
+    # 본문이 사실상 없는 항목(사진 모음·그래픽 등)은 번역할 내용이 없어 제외
+    entries = [e for e in entries if len(e.text) >= 40 or e.posts]
     # 같은 id 중복 제거(여러 URL에 같은 항목이 있을 때)
     uniq = {e.id: e for e in entries}
     return list(uniq.values()), meta, failed
