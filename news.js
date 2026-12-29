@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T03:31:41+09:00",
+ "updated": "2026-12-30T03:46:08+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:30",
+   "title_es": "AJ: Could Cuba attack the US?",
+   "title_ko": "AJ: 트럼프 대통령, 쿠바 공격 시 ‘전례 없는 힘’ 동원 경고",
+   "body_ko": "쿠바가 미국을 공격할 가능성은 있지만 비용이 클 것이라고 전문가들이 지적했다고 AJ가 전했다. 미국 대통령 도널드 트럼프는 쿠바가 보복할 경우 ‘그들이 본 적 없는 힘’으로 대응하겠다고 경고했다. 미국 대학교 국제서비스학부 명예교수 필립 브렌너는 ‘쿠바가 미국을 공격한다면 자살 행위가 될 것이며, 쿠바는 자살적인 행동을 하지 않는다’고 말했다. 노팅엄 대학교 라틴아메리카 역사 명예교수 안토니 카프시아는 ‘보복은 트럼프에게 더 심각한 공격의 구실만 제공할 것’이라고 동의했다. 독일 글로벌·지역연구소 라틴아메리카 전문가 베르트 호프만은 현재까지 아바나는 ‘신중하게 외교적으로 대응하고 있다’고 전했다. 하지만 워싱턴의 군사적 확대는 이러한 계산을 바꿀 수 있다. (AJ 라이브블로그, 18:30:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288466",
+   "id": "aj:5288466",
+   "ts": "2026-12-30T03:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "03:20",
