@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T05:01:16+09:00",
+ "updated": "2026-12-30T05:16:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "05:15",
+   "title_es": "AJ: Colombia defends US strikes despite experts’ warnings of international law breach",
+   "title_ko": "AJ: 콜롬비아 대사, 미국 쿠바 공습 정당성 옹호",
+   "body_ko": "전문가들은 타국이 무기를 보유했다고 해서 선제 공격이 정당화되지 않으며 자위권도 아니라고 경고했다고 AJ가 전했다. 미국 트럼프 행정부의 정보에 대해 브리핑을 받은 미국 의원들은 계획된 공격 징후가 없다고 말했으며, 무기 전문가들은 쿠바의 드론 보유량이 충분히 정교하지 않다고 의문을 제기했다. 그럼에도 유엔 주재 미국 대사는 미국이 공격을 기다릴 필요가 없다고 주장했다. 그는 “대통령은 미국의 적이 군사 증강을 할 때까지 기다리지 않을 것”이라고 말했다. 콜롬비아 주재 유엔 대사 J 마우리시오 가오나는 쿠바 정부의 오랜 인권 유린과 반대 의견 억압을 근거로 이번 공습이 정당하다고 강력히 옹호했다. 미국 유엔 대사 마이크 월츠는 화요일 유엔 안전보장이사회 비상회의에서 발언했다(AFP). (AJ 라이브블로그, 20:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288735",
+   "id": "aj:5288735",
+   "ts": "2026-12-30T05:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "05:05",
+   "title_es": "AJ: Former US ambassador loses citizenship after espionage conviction",
+   "title_ko": "AJ: 전 미국 대볼리비아 대사, 쿠바 스파이 혐의로 시민권 박탈",
+   "body_ko": "미국 법무부는 전 미국 대볼리비아 대사이자 고위 관료의 쿠바 스파이 혐의 유죄 판결에 따라 시민권을 박탈했다고 AJ가 전했다. 마누엘 로차는 2024년 4월 쿠바 정부의 불법 요원으로 활동한 혐의에 대해 유죄를 인정했으며, 15년형을 선고받았다. 법무부는 로차가 1973년경부터 쿠바 공화국을 비밀히 지원하고 미국을 상대로 은밀한 정보 수집 임무를 수행한 은밀한 요원으로 활동했다고 밝혔다. (AJ 라이브블로그, 20:05:29 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288851",
+   "id": "aj:5288851",
+   "ts": "2026-12-30T05:05:29+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "04:45",
