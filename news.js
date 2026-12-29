@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T19:03:50+09:00",
+ "updated": "2026-12-29T19:16:09+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "19:00",
+   "title_es": "AJ: UK’s Miliband says ‘we can’t support’ US strikes on Cuba",
+   "title_ko": "AJ: 에드 밀리밴드 영국 외교장관: '미국의 쿠바 공습을 지지할 수 없다'",
+   "body_ko": "에드 밀리밴드 영국 외교장관이 미국의 쿠바 공습에 대해 영국은 이번 군사 행동을 '국제법상 정당화할 수 있는 증거를 보지 못했다'며 '그렇기에 우리는 이를 지지할 수 없다'고 밝혔다고 AJ가 전했다. 영국 언론이 인용한 발언에서 밀리밴드 장관은 영국 정부가 이번 작전에 대해 사전에 통보받지 못했으며, 군사적 수단으로는 쿠바의 문제가 해결되지 않을 것이라고 말했다. 영국 정부가 입장을 밝히기까지 시간이 오래 걸린 이유에 대해서는 지난 24시간 동안 상황을 분석했으며 이제 명확한 입장을 내놓는 것이라고 설명했다. (AJ 라이브블로그, 10:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287153",
+   "id": "aj:5287153",
+   "ts": "2026-12-29T19:00:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
   },
   {
    "time": "18:45",
