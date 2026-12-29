@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T21:16:00+09:00",
+ "updated": "2026-12-29T21:31:31+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:20",
+   "title_es": "AJ: Cuban president thanks Mexico for support against ‘unjustified aggression’",
+   "title_ko": "AJ: 미겔 디아스카넬, ‘부당 침략’에 멕시코 지원에 감사",
+   "body_ko": "쿠바 대통령 미겔 디아스카넬이 멕시코 클라우디아 셰인바움 파르도 대통령과 회담을 가졌다고 AJ가 전했다. 그는 X에 올린 글에서 미국의 ‘부당한 침략’에 맞서 멕시코의 ‘연대·지원·후원’에 감사를 표했다. 멕시코는 미국의 쿠바 공격을 규탄하고 브라질·캐나다와 공동 성명을 발표해 섬 주권 존중과 자제 촉구를 밝혔다. (AJ 라이브블로그, 12:20:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287543",
+   "id": "aj:5287543",
+   "ts": "2026-12-29T21:20:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "21:10",
