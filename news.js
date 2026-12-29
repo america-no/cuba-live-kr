@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T23:01:13+09:00",
+ "updated": "2026-12-29T23:16:06+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:00",
+   "title_es": "AJ: Satellite imagery shows damage to buildings at naval shipyard attacked by US",
+   "title_ko": "AJ: 위성 사진 — 미국 공습으로 쿠바 해군 조선소 건물 피해 확인",
+   "body_ko": "미국 트럼프 대통령이 월요일 쿠바를 겨냥한 공습 과정에서 군사 시설과 해군 조선소가 타격을 입었다고 밝혔다. AJ의 오픈소스 부서가 입수한 플래닛 랩스(Planet Labs)의 위성 사진에 따르면, 미국 공습 약 9시간 후 촬영된 영상에서 조선소 내부 건물 중 최소 3채가 손상되었으며 그중 한 채는 완전히 파괴된 것으로 나타났다고 AJ가 전했다. (AJ 라이브블로그, 14:00:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287554",
+   "id": "aj:5287554",
+   "ts": "2026-12-29T23:00:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
   },
   {
    "time": "22:45",
