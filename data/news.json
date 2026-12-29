@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T12:46:04+09:00",
+ "updated": "2026-12-29T13:01:15+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -13,6 +13,18 @@
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
   },
   {
+   "time": "12:50",
+   "title_es": "AJ: Key takeaways from Trump’s speech on Cuba",
+   "title_ko": "AJ: 트럼프, 쿠바 공격 정당화…‘위협 없으며 추가 행동 가능’",
+   "body_ko": "트럼프 대통령은 미국의 쿠바 공습이 있은 지 약 7시간 만에 생방송에 출연해, 하와나 항구의 해군 조선소를 공격한 정당성을 설명했다. 그는 쿠바가 ‘은밀히 무인 드론·위협적인 미사일·무인 수중 공격 시스템을 포함한 무기 프로그램을 구축·개발·시험하고 있다’며 그 무기를 ‘매우 정교하다’고 주장했다. 쿠바가 미국에 즉각적인 위협을 가하는가 묻자, ‘사실에 근거한 강력한 징후가 있었고, 이제는 모든 것이 파괴돼 더 이상 일어나지 않을 것’이라고 답했다. 그는 쿠바 지도부와 대화를 진행 중이며, 만족스럽지 않을 경우 추가 군사 행동을 검토하고 있다며 ‘우리가 말하는 대로 할 것이다’라고 덧붙였다.라고 AJ가 전했다 (AJ 라이브블로그, 03:50:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286512",
+   "id": "aj:5286512",
+   "ts": "2026-12-29T12:50:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
    "time": "12:30",
    "title_es": "AJ: US lawmaker says diplomats in Havana were not warned before strikes",
    "title_ko": "AJ: 미 의회 의원, 하바나 외교관 사전 경고 없었다며 트럼프 비난",
@@ -22,6 +34,18 @@
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286471",
    "id": "aj:5286471",
    "ts": "2026-12-29T12:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "12:29",
+   "title_es": "RT: Travel warnings tighten for Cuba after US attack",
+   "title_ko": "RT: 여러 국가, 쿠바 여행 경고 강화 촉구",
+   "body_ko": "캐나다·중국·호주·뉴질랜드·독일·프랑스·네덜란드·한국이 미국의 쿠바 공격 이후 여행 경고를 발령하거나 강화했으며, 여러 정부가 국민에게 섬을 떠날 것을 촉구했다. 국제 항공 교통도 크게 차질을 빚었는데, 미국 항공당국은 미국 항공사를 쿠바 영공에서 일시 금지했고, 유럽 연합 항공사들은 1월 4일까지 해당 구역을 피하라는 권고를 내렸다. 아메리칸항공은 1월 1일까지 쿠바행을 취소했으며, 델타·아에로멕시코·스페인 에어에우로마도 일정 운항을 중단했다. 루프트한자 그룹도 쿠바 영공을 통한 운항을 일시 중단했다. 이러한 혼란은 미국의 봉쇄로 악화된 쿠바의 심각한 연료 부족 상황과 맞물려 국제 항공사의 서비스 중단을 초래했다라고 RT가 전했다 (RT, 03:29 GMT)",
+   "tag": "국제반응",
+   "src": "rt",
+   "source_url": "https://rt-english.com/news/650650-us-strike-cuba-trump/",
+   "id": "rt:489b18e84a13",
+   "ts": "2026-12-29T12:29:00+09:00",
    "model": "openai:openai/gpt-oss-120b"
   },
   {
