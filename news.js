@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T19:46:09+09:00",
+ "updated": "2026-12-29T20:01:13+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "19:45",
+   "title_es": "AJ: Russia says Putin not informed of Cuba strikes in advance",
+   "title_ko": "AJ: 러시아, 푸틴에게 쿠바 공습 사전 통보 없었다 주장",
+   "body_ko": "트럼프가 쿠바에 대한 미국의 공습을 사전에 푸틴 대통령에게 알리지 않았다고 크렘린이 주장했다고 AJ가 전했다. 크렘린 대변인 드미트리 페스코프는 기자들과의 통화에서 러시아 입장은 분쟁을 대화로 해결해야 한다고 말했다. (AJ 라이브블로그, 10:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287276",
+   "id": "aj:5287276",
+   "ts": "2026-12-29T19:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "19:30",
