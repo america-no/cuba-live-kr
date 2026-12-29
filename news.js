@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T15:31:07+09:00",
+ "updated": "2026-12-29T15:46:20+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "15:30",
+   "title_es": "AJ: Cuba’s leaders have shown time and again ‘that they do not easily yield to pressure’",
+   "title_ko": "AJ: 전문가: '쿠바 지도부, 압력에 쉽게 굴복하지 않는다'",
+   "body_ko": "국제위기그룹(CRG) 쿠바 전문가 마이클 부스타만테는 미국의 공습이 트럼프 행정부가 임기 종료 전 쿠바에 중대한 변화를 원하고, 이를 위해 확대를 감수한다는 명백한 신호라고 말했다고 AJ가 전했다. 그는 “워싱턴이 공습으로 쿠바 정부가 미국 요구에 굴복할 것이라는 기대는 확실하지 않다”고 지적했다. 부스타만테는 “쿠바 지도부는 압력에 쉽게 굴복하지 않는다”고 강조했으며, 쿠바 주도의 개혁과 워싱턴과의 협상이 ‘이상적인 결과’라면서도 현재 상황은 더 큰 확대로 이어질 가능성이 높다고 경고했다. 그는 “아바나의 대응 태도가 협상, 중단 혹은 추가 충돌 중 어느 방향으로 갈지 결정할 것”이라고 덧붙였다. (AJ 라이브블로그, 06:30:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5286771",
+   "id": "aj:5286771",
+   "ts": "2026-12-29T15:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "15:15",
