@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T20:31:16+09:00",
+ "updated": "2026-12-29T20:45:58+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "20:40",
+   "title_es": "AJ: Beijing likely to keep offering ‘crucial economic lifeline’ to Cuba",
+   "title_ko": "AJ: 베이징, 쿠바에 ‘핵심 경제 구명줄’ 지속 제공",
+   "body_ko": "베이징이 쿠바에 대한 경제 지원을 계속할 가능성이 매우 높다고 AJ가 전했다. 중국은 아바나의 주요 무역 파트너이며, 제재 속에서 정부에 핵심 경제 구명줄을 제공해 왔다. 일상 생활에 필요한 물품·무역뿐 아니라 최근 몇 달 동안 미국 연료 봉쇄로 악화된 전력 부족을 해소하기 위해 태양광 패널 선적을 확대했다. 또한 올해 1,800만 달러와 수톤의 쌀을 지원해 쿠바에 큰 도움이 되고 있다. (AJ 라이브블로그, 11:40:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287353",
+   "id": "aj:5287353",
+   "ts": "2026-12-29T20:40:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "20:30",
