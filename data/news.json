@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-29T21:46:00+09:00",
+ "updated": "2026-12-29T22:01:18+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:45",
+   "title_es": "AJ: Many within the UK’s Labour Party would like the government to come out more strongly against the US",
+   "title_ko": "AJ: 영국 노동당·내부, 미국 쿠바 공습에 강경 입장 촉구",
+   "body_ko": "앤디 번햄 영국 노동당 정부가 국제 정치에서 첫 시험대에 오른 것으로, 이란 문제를 이어받았다. 노동당이 국제 정의를 표방하고 트럼프 대통령이 쿠바 공습을 정당화할 증거를 제시하지 않은 상황에서 번햄 영부장이 미국의 행동을 지지할 가능성은 낮다고 AJ가 전했다. 현재 정부가 이를 규탄할 수 있을지는 ‘아직 아니다’는 입장이며, 당 내부에는 정부가 미국에 대해 보다 강경히 나서길 바라는 목소리가 다수 있다. 최근 외무장관 에드 밀리밴드가 발표한 성명은 영국 정부에 시간을 벌어 주며, 증거 제시를 미국에 요구하는 입장을 재확인했다. (AJ 라이브블로그, 12:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5287466",
+   "id": "aj:5287466",
+   "ts": "2026-12-29T21:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "21:30",
