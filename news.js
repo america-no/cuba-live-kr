@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T04:01:26+09:00",
+ "updated": "2026-12-30T04:16:02+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,19 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "04:00",
+   "title_es": "AJ: Democratic senator summons heads of CIA, National Intelligence to testify next week",
+   "title_ko": "AJ: 민주당 상원의원 마크 워너, CIA·국가정보국장 소환 예고",
+   "body_ko": "민주당 상원의원 마크 워너가 상원 정보위원회 차기 위원장으로서 미국의 쿠바 공격과 관련해 국가정보국장과 CIA장을 다음 주 청문회에 소환하겠다고 발표했다고 AJ가 전했다. 워너 상원의원은 X에 올린 영상 메시지에서 트럼프 대통령이 아바나 항구를 폭격한 결정을 ‘잘못된 판단’이며 ‘계획 없이 진행된’ 행위라고 비판했다. 그는 ‘트럼프는 즉각적인 위협이라도 있는 듯 쿠바 드론 창고를 폭격했다. 전혀 설득력이 없다’고 지적했다. 이어 ‘나는 쿠바가 미국에 임박한 위협을 제시한다는 정보를 본 적이 없으며, 미국 국민은 답변을 받을 권리가 있다. 나는 반드시 그 답을 얻겠다’고 덧붙였다. (AJ 라이브블로그, 19:00:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail#update-5288586",
+   "x_post": "나는 쿠바가 미국에 임박한 위협을 제시한다는 정보를 본 적이 없다. 미국 국민은 답변을 받을 자격이 있으며, 나는 이를 반드시 얻을 것이다. — 마크 워너 상원의원(@MarkWarner), 2026년 12월 29일",
+   "id": "aj:5288586",
+   "ts": "2026-12-30T04:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "03:45",
