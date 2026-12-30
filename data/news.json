@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T17:48:43+09:00",
+ "updated": "2026-12-30T18:03:11+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:45",
+   "title_es": "AJ: Beyond US-Cuba tensions, attention is also turning to the island’s natural resources",
+   "title_ko": "AJ: 미국·쿠바 긴장, 섬 천연자원 주목",
+   "body_ko": "미국은 쿠바에 대한 군사 행동이 무기 프로그램 제거를 목표로 했다고 밝혔지만, 일부 미국 정치인들은 섬의 광물 부가 역할을 했을 가능성을 제기했다고 AJ가 전했다. 쿠바는 섬 동부에 니켈과 코발트가 풍부하게 매장돼 있다. 두 광물은 미국이 중요한 광물로 분류한다. 쿠바는 세계에서 다섯 번째로 큰 국가 코발트 비축량을 보유하고 있으며, 약 50만 톤에 달해 미국 비축량의 7배 이상이다. 코발트는 충전식 배터리, 항공기 엔진, 군사 장비에 사용돼 워싱턴에 전략적 중요성을 가진다. 코발트 채굴은 주로 콩고민주공화국이 주도하지만, 정제 단계는 중국이 장악하고 있다. 미국은 공급원을 다변화하고 중국 의존도를 낮추려 한다. 그러나 쿠바는 연료 부족과 투자 부재로 광산 개발 능력이 제한돼 비축량의 일부만 채굴할 수 있다. (AJ 라이브블로그, 08:45:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290291",
+   "id": "aj:5290291",
+   "ts": "2026-12-30T17:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "17:30",
