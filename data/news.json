@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T20:02:22+09:00",
+ "updated": "2026-12-30T20:16:14+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "20:00",
+   "title_es": "AJ: US undertaking ‘aggression in hemisphere it considers its own’: Cuba’s deputy FM",
+   "title_ko": "AJ: 쿠바 부외교장관, 미국을 ‘자기 반구 침략’이라 비난",
+   "body_ko": "쿠바 부외교장관 카를로스 페르난데스·데·코시오가 X에 올린 글에서 미국의 대쿠바 행동을 규탄했다. 그는 “미국 제국주의의 새로운 전설은 자국이 ‘자기 반구’라 여기는 지역에서 가상의 위협을 구실로 침략·약탈·지배를 감추는 것”이라며 근거 없는 구실이라고 주장했다. AJ가 전했다 (AJ 라이브블로그, 11:00:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290688",
+   "id": "aj:5290688",
+   "ts": "2026-12-30T20:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "19:45",
