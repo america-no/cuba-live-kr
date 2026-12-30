@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T18:48:32+09:00",
+ "updated": "2026-12-30T19:16:24+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "19:00",
+   "title_es": "AJ: Pope Leo calls on Cuba and US to engage in ‘constructive dialogue’",
+   "title_ko": "AJ: 교황 레오, 쿠바·미국에 ‘건설적 대화’ 촉구",
+   "body_ko": "교황 레오 14세는 수요일 바티칸에서 순례자들을 대상으로 미국의 쿠바 공격에 대해 발언하며, ‘쿠바와 미국 당국이 진정성 있는 건설적 대화에 나서야 한다’고 강조했다. 그는 쿠바 국민의 복지가 모든 고려와 결정의 중심이 되어야 하며, 폭력을 극복하고 인간 존엄·인권·시민 자유·주권을 완전히 존중하는 평화와 대화의 길을 모색해야 한다고 덧붙였다. — AJ가 전했다 (AJ 라이브블로그, 10:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290566",
+   "id": "aj:5290566",
+   "ts": "2026-12-30T19:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "18:45",
