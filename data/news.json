@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T23:31:08+09:00",
+ "updated": "2026-12-30T23:46:07+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:30",
+   "title_es": "AJ: US political goal in Cuba clearer, but not completely transparent",
+   "title_ko": "AJ: 미국, 쿠바 정책 목표 명확히… 완전 투명성은 아니다",
+   "body_ko": "미국의 쿠바에 대한 정치적 목표가 명확해졌지만 완전 투명하지는 않다라고 AJ가 전했다. 대통령은 서반구에서 공산주의를 몰아내는 정치적 변화를 목표로 한다고 여러 차례 강조했으며, 외교적 압박과 추가 군사 행동이 뒤따르고 있다. 트럼프 대통령은 미국의 인내가 무한하지 않다며 구체적인 행동 기한을 제시하지 않아 혼란이 빚이고, 라틴아메리카 동맹국들 사이에서도 지지가 일치하지 않는다. 아르헨티나·콜롬비아·엘살바도르는 대통령의 조치를 지지하지만, 다수 국가들은 대화의 절실함을 강조하고 있다. 트럼프 대통령의 언어는 신중한 편이며, 국무장관 마르코 루비오(국무장관)는 대화가 긍정적이었지만 검증된 돌파구는 없다고 밝혔다. 루비오는 월요일과 화요일에 쿠바 관계자와 잦은 접촉을 가졌다고 전했다. 대통령은 미국이 지배를 원하지 않으며 쿠바 국민을 위한 성공적인 대화가 되길 바란다고 공개적으로 말했지만, 구체적 결과는 여전히 모호하다. (AJ 라이브블로그, 14:30:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291082",
+   "id": "aj:5291082",
+   "ts": "2026-12-30T23:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "23:20",
