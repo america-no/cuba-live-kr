@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T19:16:24+09:00",
+ "updated": "2026-12-30T19:31:30+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "19:25",
+   "title_es": "AJ: Cuba has likely maintained contact with the US",
+   "title_ko": "AJ: 쿠바, 미국과 비밀 접촉 유지… 외교 관계 단절",
+   "body_ko": "쿠바가 공개적으로 공식 협상을 부인하면서도 워싱턴과 비밀 접촉을 유지하고 있다고 라틴아메리카 전문 정치분석가 네스토르 프리토 아마도르가 AJ에 전했다. 아바나는 월요일 미국 공습 이후 ‘폭격당한 국가와는 대화를 정당화할 수 없다’며 외교 관계를 단절했다고 발표했지만, 그의 정부 내부 소식통은 미국 대사관 직원들의 안전한 귀국을 위한 논의와 향후 대화 가능성을 위한 문이 열려 있다고 전했다. 프리토는 현재 대화가 일주일 전보다 크게 약화됐으며, 쿠바는 이번 공격을 ‘자체 체제에 대한 잠재적 위협’으로 보고 있다고 덧붙였다. (AJ 라이브블로그, 10:25:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290561",
+   "id": "aj:5290561",
+   "ts": "2026-12-30T19:25:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "19:15",
+   "title_es": "AJ: ‘I don’t think an illegal war is the way’: Mixed feelings in Miami to US attacks on Cuba",
+   "title_ko": "AJ: 마이애미 쿠바계, 미국 공격에 상반된 반응",
+   "body_ko": "트럼프가 보수 라틴아메리카·카리브 동맹 ‘Shield of the Americas’ 회의에서 쿠바에 대한 위협을 재차 제기했다고 AJ가 전했다. 일부 라틴아메리카 국가들은 이번 미국 공습을 환영했지만 국제적 비난이 광범위했다. 마이애미에서도 쿠바계 미국인들의 반응은 엇갈렸다. 많은 이들이 공습을 축하했지만, 전 민주당 하원의원 후보 엘리엇 로드리게스는 ‘불법 전쟁은 방법이 아니다’라며 폭탄이 자신의 쿠바 가족이 사는 곳에서 1마일 정도 떨어진 곳에 떨어졌다고 밝혔다. 니카라과 식당을 찾은 손님들은 ‘니카라과·베네수엘라·쿠바가 같은 상황에 놓였다’며 향후 상황을 우려했고, 마리아는 ‘베네수엘라 정권이 바뀌지 않았으니 이번 행정부가 무엇을 원하는지 의문이다’며 의구심을 표했다. (AJ 라이브블로그, 10:15:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290305",
+   "id": "aj:5290305",
+   "ts": "2026-12-30T19:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "19:00",
