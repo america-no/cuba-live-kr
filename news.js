@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T23:46:07+09:00",
+ "updated": "2026-12-31T00:01:28+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:45",
+   "title_es": "AJ: Are US claims about Cuba’s military capabilities justified?",
+   "title_ko": "AJ: 미국 주장에 쿠바 대통령, ‘공격 무기 보유·개발 없으며…’",
+   "body_ko": "트럼프 대통령은 월요일 아바나에 대한 미국 공습이 드론·미사일 프로그램을 겨냥했으며, 이는 미국에 ‘직접적인 위협’이라고 주장했다고 AJ가 전했다. 그는 또한 섬에서의 외국 정보 활동에 대한 오랜 우려를 표명했다. 하지만 쿠바 대통령 미겔 디아스카넬은 ‘혁명군 무장세력 사업체계에 속한 시설’이 맞았다고 밝히며, 쿠바는 ‘미국 영토를 공격할 공격 무기를 취득·개발한 적 없으며, 앞으로도 그렇게 하지 않을 것’이라고 강조했다. 군사 분석가 엘리야 마니에는 워싱턴이 쿠바가 항공 드론·미사일·무인 수중 시스템을 개발하고 있다고 주장하지만, ‘미국 의원과 정보 전문가들은 이 능력들의 정교함과 작전 준비태세에 의문을 제기하고 있다’고 지적했다. (AJ 라이브블로그, 14:45:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291204",
+   "id": "aj:5291204",
+   "ts": "2026-12-30T23:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "23:30",
