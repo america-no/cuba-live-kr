@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T00:16:02+09:00",
+ "updated": "2026-12-31T00:31:07+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:15",
+   "title_es": "AJ: WATCH: Cuba refutes Trump’s claims of progress in talks",
+   "title_ko": "AJ: 쿠바 정부 — 트럼프 행정부의 '회담 진전' 주장 전면 부인",
+   "body_ko": "쿠바 정부가 워싱턴과 아바나 간의 회담이 진전되었다는 미국 국무부의 주장을 반박했다고 AJ가 전했다. 엔리케 오르타 곤살레스 주러시아 쿠바 대사는 '미 국무부의 주장을 단호히 부인한다'며, '배신적인 군사 침략' 전후로 어떠한 회담도 없었다고 밝혔다. (AJ 라이브블로그, 15:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291349",
+   "id": "aj:5291349",
+   "ts": "2026-12-31T00:15:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
   },
   {
    "time": "00:00",
