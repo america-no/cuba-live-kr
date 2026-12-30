@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T15:46:04+09:00",
+ "updated": "2026-12-30T16:01:25+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "16:00",
+   "title_es": "AJ: WATCH: Condemnation from Cuba’s UN Ambassador at emergency UN meeting",
+   "title_ko": "AJ: 쿠바 UN 대사, 긴급 유엔 회의서 미국 공습 ‘범죄 행위’ 규탄",
+   "body_ko": "쿠바 UN 대사가 긴급 유엔 안보리 회의에서 월요일 미국 공습을 ‘범죄 행위’라며 규탄했다고 AJ가 전했다. 그는 회의 중 해당 발언을 했으며, 아래 영상에서 그의 논평을 확인할 수 있다. (AJ 라이브블로그, 07:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290057",
+   "id": "aj:5290057",
+   "ts": "2026-12-30T16:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "15:50",
+   "title_es": "AJ: What was Marco Rubio’s role in the US attack on Cuba?",
+   "title_ko": "AJ: 마르코 루비오, 쿠바 공습 ‘외교·안보 책임자’ 역할",
+   "body_ko": "마르코 루비오가 미국의 쿠바 공습에서 어떤 역할을 했는지 AJ가 전했다. 루비오는 트럼프 행정부에서 국무장관과 국가안보보좌관 두 직책을 겸임했다. 전문가들은 이로 인해 목표가 다소 달라질 수 있다고 분석했다. 국무장관으로서는 트럼프 대통령의 최고 외교 고문이며, 군사 작전에서는 동맹·적국의 반응과 힘 사용의 광범위한 영향을 다루는 외교 업무에 집중한다. 국가안보보좌관으로서는 ‘전쟁과 평화 결정이 이루어지는’ 국가안보회의를 주재한다는 전 국무부 대변인 네드 프라이스의 설명이 있다. 공습 전 며칠, 루비오는 마라라고 리조트에서 트럼프와 소수 고문들과 함께 있었다. 그러나 월요일 공격 이후 월스트리트저널은 그가 대규모 군사 개입을 경고하며, 장기 전쟁으로 이어지고 경제·인도주의적 책임을 미국이 떠안게 될 위험을 제기했다고 보도했다. (AJ 라이브블로그, 06:50:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289982",
+   "id": "aj:5289982",
+   "ts": "2026-12-30T15:50:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "15:30",
