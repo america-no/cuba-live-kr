@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T02:31:10+09:00",
+ "updated": "2026-12-31T02:57:13+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:55",
+   "title_es": "AJ: Israeli attack on Gaza’s Al-Bureij camp kills one person",
+   "title_ko": "AJ: 이스라엘, 가자지구 알-부레이지 캠프 공격… 1명 사망",
+   "body_ko": "이스라엘 군용기가 가자지구 중부 부레이지 난민 캠프의 가옥을 폭격해 최소 1명이 숨지고 다른 이들이 다쳤다고 알-아우다(Al-Awda) 병원 관계자가 현지 취재진에게 전했다. 의료계 소식통에 따르면, 이날 새벽 이후 가자지구 전역에서 이스라엘의 공격으로 최소 3명이 사망했다. AJ가 전했다. (AJ 라이브블로그, 17:55:00 UTC)",
+   "tag": "현장",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291751",
+   "id": "aj:5291751",
+   "ts": "2026-12-31T02:55:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
+  },
+  {
+   "time": "02:45",
+   "title_es": "AJ: Switzerland offers to mediate US-Cuba crisis as European criticism mounts",
+   "title_ko": "AJ: 스위스 — '요청 시 미·쿠바 위기 중재할 준비 돼 있다'",
+   "body_ko": "스위스 연방 외교부는 미국이 월요일 쿠바 군사 시설에 공습을 감행한 이후, 요청이 있을 경우 미국과 쿠바 사이의 중재를 도울 준비가 되어 있다고 밝혔다. 스위스 외교부는 성명을 통해 '한쪽 또는 양측의 요청이 있다면, 1961년부터 2015년까지 미국과 쿠바의 보호국으로서 수행했던 임무와 마찬가지로 스위스의 선의의 직무(good offices)를 제공할 준비가 되어 있다'고 전했다. 스위스는 양국이 외교 관계를 단절했던 1961년 이후 쿠바 내 미국 이익을 대변했으며, 1991년부터는 미국 내 쿠바 이익을 대변하는 보호국 역할을 수행했다. 스위스의 보호국 임무는 버락 오바마 전 미국 대통령 시절 양국 관계 개선으로 외교 관계가 복원되고 대사관이 재개된 2015년 7월에 종료됐다. AJ가 전했다. (AJ 라이브블로그, 17:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291701",
+   "id": "aj:5291701",
+   "ts": "2026-12-31T02:45:00+09:00",
+   "model": "openai:google/gemma-4-26b-a4b-it:free"
   },
   {
    "time": "02:15",
