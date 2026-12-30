@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T03:31:10+09:00",
+ "updated": "2026-12-31T04:01:34+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:45",
+   "title_es": "AJ: WATCH: Germany says US strikes on Cuba have no basis in international law",
+   "title_ko": "AJ: 독일, 미국 쿠바 공습 국제법 위반 주장",
+   "body_ko": "독일이 미국의 쿠바 공습이 국제법에 근거가 없다고 의문을 제기했다고 AJ가 전했다. 독일은 프랑스와 영국에 이어 세 번째 나토 회원국으로 이번 공격을 비판했다. 트럼프 대통령은 이번 공습이 하바나의 ‘드론·미사일 프로그램’이라고 주장하며 군사 시설을 목표로 삼았다고 밝혔다. (AJ 라이브블로그, 18:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291757",
+   "id": "aj:5291757",
+   "ts": "2026-12-31T03:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "03:15",
