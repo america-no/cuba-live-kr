@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T04:31:31+09:00",
+ "updated": "2026-12-31T05:01:12+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "04:45",
+   "title_es": "AJ: FAA extends flight ban over eastern Cuban airspace",
+   "title_ko": "AJ: FAA, 동부 쿠바 영공 비행 금지 1월 1일까지 연장",
+   "body_ko": "미 연방항공청(FAA)이 동부 쿠바 영공에 대한 미국 항공사 비행 금지를 1월 1일 동부표준시 오후 2시(그리니치 표준시 19시)까지 연장했다고 AJ가 전했다. FAA는 월요일 미국의 쿠바 공습 이후 쿠바 전체 비행정보구역을 통과하지 말 것을 처음 요청했으며, ‘지속적인 군사 활동’에 따른 안전 위험을 이유로 제한을 두 차례 연장했다. 관광객들은 2026년 12월 29일 아바나의 호세 마르티 국제공항에서 취소된 항공편에 대한 정보를 기다리고 있다. (AJ 라이브블로그, 19:45:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291867",
+   "id": "aj:5291867",
+   "ts": "2026-12-31T04:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "04:15",
