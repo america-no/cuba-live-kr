@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T18:18:59+09:00",
+ "updated": "2026-12-30T18:32:14+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "18:30",
+   "title_es": "AJ: US faced widespread diplomatic condemnation at emergency UNSC meeting",
+   "title_ko": "AJ: 미국, 유엔 안보리 긴급회의서 대쿠바 공습으로 외교적 규탄 직면",
+   "body_ko": "미국이 쿠바 공습과 관련해 이번 화요일 열린 유엔 안전보장이사회 긴급회의에서 광범위한 비판에 직면했다고 AJ가 전했다. 마이크 왈츠 유엔 주재 미국 대사는 아바나의 '공격용 드론 및 미사일 프로그램' 핵심 군사시설을 파괴하기 위해 트럼프 대통령이 공격을 명령했으며, 인명 피해를 피하도록 시점을 조율했다고 주장했다. 반면 에르네스토 소베론 구스만 유엔 주재 쿠바 대사는 미국 영토를 공격할 무기를 획득하거나 개발한 적이 없다며 미국의 명분을 '완전한 비방이자 거짓'이라고 반박했다. 푸총 유엔 주재 중국 대사도 중국이 쿠바를 정보 수집에 활용한다는 미국의 주장을 '전혀 사실무근'이라며 일축했다. 비이사국 10여 개국도 이번 공격이 국제법 위반이라는 우려를 쏟아냈으나 회의에서 구체적 조치는 도출되지 않았으며, 거부권이 없는 유엔 총회로 결의안을 넘겨야 한다는 목소리가 커지고 있다. (AJ 라이브블로그, 09:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290469",
+   "id": "aj:5290469",
+   "ts": "2026-12-30T18:30:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
+  },
+  {
+   "time": "18:15",
+   "title_es": "AJ: Cubans deported by the US to Mexico stranded in legal limbo",
+   "title_ko": "AJ: 미국서 멕시코로 추방된 쿠바인 수천 명, 법적 불안정에 갇혀",
+   "body_ko": "쿠바 주민들이 미국의 추가 군사행동을 우려하는 가운데, 수천 명의 또 다른 쿠바인들이 타국에서 법적 사각지대에 갇혀 있다고 AJ가 전했다. 트럼프 행정부의 제3국 추방 정책에 따라 미국은 수천 명의 쿠바인을 멕시코로 추방했다. 휴먼라이츠워치(HRW)는 4,300명 이상의 쿠바인이 추방됐으며 대부분 남동부 타바스코주로 보내졌다고 밝혔다. 71세의 윌리엄 키로스는 타바스코주 비야에르모사의 암파리토 쉼터에서 청소로 숙식을 해결하며 '우리는 이민자가 아니다. 정부 비행기로 이송돼 이곳에 내던져졌다'고 토로했다. 46년 전 쿠바에서 정치범으로 수감됐던 라파엘 미고야는 귀국할 수 없다며 거리 생활로 인한 우울감을 호소했다. HRW는 트럼프 행정부가 본국으로 추방할 수 없는 사람들을 위해 멕시코를 '하치장'으로 이용하고 있다고 비판했다. (AJ 라이브블로그, 09:15:00 UTC)",
+   "tag": "현장",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290428",
+   "id": "aj:5290428",
+   "ts": "2026-12-30T18:15:00+09:00",
+   "model": "gemini:gemini-3.8-flash"
   },
   {
    "time": "18:00",
