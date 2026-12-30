@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T22:01:40+09:00",
+ "updated": "2026-12-30T22:31:18+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:15",
+   "title_es": "AJ: Germany sees no basis in international law for US strikes on Cuba",
+   "title_ko": "AJ: 독일, 미국 쿠바 공습 국제법 근거 없다고 판단",
+   "body_ko": "베를린에서 열린 기자회견에서 독일 정부 대변인은 '지금까지 제시된 정보에 비추어 미국의 군사 공습이 국제법에 따라 수행된 것으로 결론 내릴 근거가 없다'고 밝혔다고 AJ가 전했다. 프랑스의 에마뉘엘 마크롱 대통령은 이번 공격을 국제법 위반이라고 비판했으며, 영국의 앤디 번햄 총리는 정당성을 뒷받침할 증거가 없다고 보고 미국의 행동을 지지할 수 없다고 말했다. (AJ 라이브블로그, 13:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290950",
+   "id": "aj:5290950",
+   "ts": "2026-12-30T22:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "22:00",
