@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T15:16:03+09:00",
+ "updated": "2026-12-30T15:46:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,31 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "15:30",
+   "title_es": "AJ: US strikes on Cuba could fuel organised crime in the region",
+   "title_ko": "AJ: 미국 쿠바 공습, 지역 조직범죄 촉진 우려",
+   "body_ko": "미국의 쿠바 공습이 지역 내 여러 차례 미국 행동의 첫 단계가 될 수 있다고 카트린 한싱 교수(시티 대학교 뉴욕)가 AJ에 전했다. 그녀는 “미국이 베네수엘라와 쿠바를 지목하며 이 지역의 ‘보스’가 누구인지 명확히 했다”고 말했다. 한싱은 쿠바에서의 군사적 격화가 “시민 불안과 난민 위기의 강력한 잠재력을 가지고 있어 전역에 영향을 미칠 수 있다”고 경고했다. 또한 쿠바 북해안의 수백 개 무인 섬이 수년간 마약 밀매와 초국적 범죄 조직에게 ‘이상적인 부동산’으로 주목받아 왔다고 덧붙였다. 상황이 악화되고 쿠바 정부가 권력을 양보하지 않을 경우, 이번 공격이 ‘아메리카 방패’가 억제하려는 조직범죄와 마약 밀매를 오히려 촉진할 수 있다고 지적했다. (AJ 라이브블로그, 06:30:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289949",
+   "id": "aj:5289949",
+   "ts": "2026-12-30T15:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "15:20",
+   "title_es": "AJ: US-led Shield of the Americas group backs Washington’s ‘security concerns’ on Cuba",
+   "title_ko": "AJ: 미국 주도 ‘아메리카 방패’ 연합, 쿠바 안보 우려 지지",
+   "body_ko": "미국 주도 ‘아메리카 방패’ 정상회의가 플로리다 팜비치에서 열렸다고 AJ가 전했다. 백악관은 15개 회원국이 쿠바에 관한 공동 선언을 발표했다고 밝혔다. 라틴아메리카·카리브 국가 지도자들은 “미국이 제기한 쿠바의 드론·미사일 역량 개발에 대한 안보 우려를 인정한다”고 명시했고, 서구반도 평화·안보 위협에 공동 대응하겠다는 의지를 재확인했다. 또한 “쿠바 정권이 자국민이나 방패 연합 회원국·시민에 대한 폭력을 확대하지 말라”고 촉구했다. 연합 회원국은 미국, 아르헨티나, 볼리비아, 칠레, 코스타리카, 도미니카공화국, 에콰도르, 엘살바도르, 가이아나, 온두라스, 파나마, 파라과이, 트리니다드토바고이다. (AJ 라이브블로그, 06:20:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289947",
+   "x_post": "오늘 밤, 도널드 J. 트럼프 대통령이 ‘아메리카 방패’ 국가들과 함께 쿠바에 대한 공동 선언에 서명했다. — 백악관(@WhiteHouse), 2026년 12월 30일",
+   "id": "aj:5289947",
+   "ts": "2026-12-30T15:20:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "15:00",
