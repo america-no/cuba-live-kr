@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T01:01:19+09:00",
+ "updated": "2026-12-31T01:31:08+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "01:15",
+   "title_es": "AJ: What is the Canadian mining company linked to Cuba and how is Trump involved?",
+   "title_ko": "AJ: 샤리트 인터내셔널, 트럼프 연계 투자자에게 지분 매각 추진",
+   "body_ko": "샤리트 인터내셔널은 캐나다에 본사를 둔 코발트·니켈 채굴·정제 선두 기업이라고 AJ가 전했다. 1990년대 중반 쿠바 정부와 모아 시의 대규모 니켈·코발트 광산에서 50대50 합작투자를 설립했으나, 워싱턴이 쿠바에 대한 제재를 강화하자 5월에 참여를 중단했다. 같은 달 비구속적 계약으로 전 트럼프 고문이 운영하는 미국 기업에 지배 지분을 할인된 가격에 매각하려 했다. 트럼프 기부자 레이 워시번이 설립한 가족 투자사 길론 캐피털은 사모 방식으로 샤리트 주식 최대 55%를 현재 주가보다 낮은 가격에 인수 논의 중이다. 월요일 미국 공습 이후, 임시 CEO 피터 핸콕은 워싱턴이 모아 광산 재가동에 필요한 허가를 '가능한 한 빨리' 내줄 것을 기대한다고 밝혔다. 화요일 토론토 증시에서 샤리트 주가는 35캐나다센트에 75% 상승해 마감했다. (AJ 라이브블로그, 16:15:55 UTC)",
+   "tag": "경제",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291543",
+   "id": "aj:5291543",
+   "ts": "2026-12-31T01:15:55+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "00:45",
