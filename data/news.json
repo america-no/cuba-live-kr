@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T00:01:28+09:00",
+ "updated": "2026-12-31T00:16:02+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:00",
+   "title_es": "AJ: Latin American support for US strikes likely ‘transactionalism’",
+   "title_ko": "AJ: 라틴아메리카 일부, 미국 쿠바 공습 ‘거래주의’ 지원 의심",
+   "body_ko": "트럼프 대통령이 플로리다 마라라고 리조트에서 주최한 저녁 만찬에서 미국과 ‘아메리카 방패’ 지역 국가들이 쿠바에 대한 공동 선언문에 서명했다고 AJ가 전했다. 선언문은 아바나의 군사 역량에 대한 미국의 안보 우려를 인정한다. 트럼프 행정부는 서명국 명단을 공개하지 않았지만, 미국 주도의 정치·안보 연합에는 아르헨티나, 볼리비아, 칠레, 콜롬비아, 코스타리카, 도미니카공화국, 에콰도르, 엘살바도르, 가이아나, 온두라스, 파나마, 파라과이, 페루, 트리니다드토바고 등이 포함된다고 전했다. 차터햄 하우스 라틴아메리카 프로그램 책임자인 크리스토퍼 사바티니는 “거래주의”가 일부 라틴아메리카 국가들의 미국 쿠바 공습 지지 배경이라고 말했다. 그는 또한 이는 라틴아메리카에 새로운 질서가 형성된 신호는 아니며, 이념적 친밀감은 있을 수 있지만 트럼프를 뒤받치는 견고한 지도자·국가 블록을 의미하지는 않는다며, “우리는 NATO와 같은 동맹을 말하는 것이 아니라, 실질이 없는 고상한 선언과 약속을 내놓는 또 다른 라틴아메리카 정상회의를 이야기하고 있다”고 덧붙였다. (AJ 라이브블로그, 15:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291241",
+   "id": "aj:5291241",
+   "ts": "2026-12-31T00:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "23:45",
