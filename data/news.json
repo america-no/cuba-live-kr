@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T00:31:07+09:00",
+ "updated": "2026-12-31T00:46:07+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:30",
+   "title_es": "AJ: Venezuela opposition figure Machado calls US strikes on Cuba ‘historic’",
+   "title_ko": "AJ: 베네수엘라 야당 인사 마리아 마차도, 미국 쿠바 공습 ‘역사적’이라 평가",
+   "body_ko": "베네수엘라 야당 인사 마리아 마차도가 미국의 쿠바 공습을 ‘역사적’이라 평가했다고 AJ가 전했다. 마차도는 미국 매체 Fox News와의 인터뷰에서 “쿠바에서 거의 70년, 베네수엘라에서 30년 동안 폭압이 이어졌다”며 “드디어 자유와 존엄, 번영, 민주주의로 가는 길이 보인다”고 말했다. 그녀는 쿠바 정부가 증거 없이 베네수엘라 군대와 보안기관에 침투하고, 헤즈볼라 등 테러단체 요원 수천 명에게 베네수엘라 여권을 제공했으며, 이를 통해 지역 여러 국가를 불안정하게 만들었다고 비난했다. (AJ 라이브블로그, 15:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291369",
+   "id": "aj:5291369",
+   "ts": "2026-12-31T00:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "00:15",
