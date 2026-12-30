@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T00:46:07+09:00",
+ "updated": "2026-12-31T01:01:19+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "00:45",
+   "title_es": "AJ: Mexican president reiterates Cuba posed ‘no risk’ to US",
+   "title_ko": "AJ: 멕시코 대통령, '미국에 위험 없다' 재확인",
+   "body_ko": "멕시코 대통령 클라우디아 셰인바움은 쿠바가 미국에 위험을 초래하지 않는다며 미국의 아바나 항구 공습을 정당화할 근거가 없다고 재확인했다고 AJ가 전했다. 그녀는 일일 기자회견에서 유엔에 ‘위험이 없도록’ 확인해 달라고 요청하고, 안보리 구조를 비판하며 네 명의 거부권 보유국이 공습에 반대하고 ‘매우 적은 국가만이 이 행동을 지지한다’고 말했다. 셰인바움 대통령은 이전에도 쿠바를 지지해 왔으며, 화요일에 쿠바 대통령 미겔 디아스카넬과 전화통화를 하면서 위기 해결을 위한 유엔 안보리 회의를 지지했다고 전했다. 디아스카넬 대통령은 그녀가 공습을 규탄한 뒤 연대에 감사를 표했다. (AJ 라이브블로그, 15:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291445",
+   "id": "aj:5291445",
+   "ts": "2026-12-31T00:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "00:30",
