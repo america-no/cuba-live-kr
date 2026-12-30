@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T17:01:30+09:00",
+ "updated": "2026-12-30T17:16:48+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:00",
+   "title_es": "AJ: China says it supports Cuba, urges US to avoid further escalation",
+   "title_ko": "AJ: 중국 외교부, 쿠바 지원·미국에 긴장 완화 촉구",
+   "body_ko": "중국 외교부는 쿠바의 독립과 자주성을 수호하는 것을 지원한다며 미국에 추가적인 긴장 고조를 피하고 대화로 돌아올 것을 촉구했다고 AJ가 전했다. 외교부 대변인 마오 닝은 기자회견에서 “힘의 남용은 판도라 상자를 열 뿐이며 정글의 법칙은 인류 전체의 공동 이익을 해친다”며 무력 사용의 위험성을 강조했다. (AJ 라이브블로그, 08:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290200",
+   "id": "aj:5290200",
+   "ts": "2026-12-30T17:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "16:45",
