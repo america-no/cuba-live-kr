@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T05:46:03+09:00",
+ "updated": "2026-12-30T15:02:09+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,54 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "14:45",
+   "title_es": "AJ: Could China or Russia support Cuba in a conflict with the US?",
+   "title_ko": "AJ: 중국·러시아, 쿠바·미국 충돌 지원 가능성 낮다",
+   "body_ko": "분석가들은 중국이나 러시아가 미국과의 충돌에서 쿠바를 지원할 가능성은 낮다고 말했다. 군사 분석가 엘리야 마니에는 ‘양국 모두 군사 지원 능력은 있다’고 인정했지만 ‘미국과 직접 대치할 의지는 또 다른 문제’라고 지적했다. 그는 워싱턴이 카리브해에서 압도적인 군사 우위를 가지고 있다고 덧붙였다. 또한 푸틴 대통령은 최근 몇 년간 우크라이나 전쟁 속에서 도널드 트럼프와 보다 건설적인 관계를 구축하는 데 정치적 자본을 투자해 왔다. 마니에는 ‘우크라이나와 향후 유럽 안보 구조가 러시아의 국가 이익에 쿠바보다 훨씬 더 중요하다’며 푸틴이 미묘한 입장을 유지해야 한다고 설명했다. ‘모스크바가 미국의 공격에 무관심하게 보일 수는 없으며, 그렇게 되면 국제적 신뢰도가 떨어지고 다른 국가들이 러시아와의 전략적 관계 가치를 의문시하게 된다’고 강조했다. — AJ가 전했다 (AJ 라이브블로그, 05:45:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289896",
+   "id": "aj:5289896",
+   "ts": "2026-12-30T14:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "14:37",
+   "title_es": "AJ: WATCH: Trump says Rubio holding daily talks with Cuba after US strikes",
+   "title_ko": "AJ: 트럼프, 쿠바와 일일·시간 협상 진행 중이라며 루비오 언급",
+   "body_ko": "도널드 트럼프 대통령은 팜비치에서 열린 ‘아메리카 방패’ 정상회담에서 마르코 루비오 국무장관이 쿠바 관계자와 ‘일일·시간 단위’로 대화하며 미국 조건을 전달하고 있다고 말했다고 AJ가 전했다. 이 발언은 아바나에 대한 미국 공습 직후에 나온 것이다. 관련 영상이 아래에 제공된다. (AJ 라이브블로그, 05:37:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289875",
+   "id": "aj:5289875",
+   "ts": "2026-12-30T14:37:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "14:33",
+   "title_es": "AJ: A recap of recent developments",
+   "title_ko": "AJ: 최근 전개 정리 — 트럼프·루비오·디아스카넬 발언",
+   "body_ko": "미국 도널드 트럼프 대통령은 마르코 루비오 국무장관이 쿠바에 미국 조건을 전달하기 위해 파견됐으며 쿠바 지도자들과 일일·시간 단위로 대화하고 있다고 밝혔다고 AJ가 전했다. 루비오 장관은 대화를 나누는 상대를 밝히지 않으며, 미국은 현재 혹은 가까운 미래에 우리를 위협할 수 있는 무기를 개발하는 어떠한 국가도 용납하지 않겠다고 말했다. 쿠바 유엔대표 에르네스토 소베론 구즈만은 공격 직전·직후에 미국 정부와의 협상이 없었다고 전했다. 쿠바 대통령 미겔 디아스카넬은 워싱턴의 ‘배신적인 군사 침략’에 대한 국제적 반대를 환영한다고 밝혔다. 18명의 민주당 상원의원은 트럼프 대통령·루비오 장관·피트 헤그세스 국방장관에게 서한을 보내, 쿠바에 대한 공습의 법적·정보적 근거를 의문시하고 추가 군사 행동 중단을 촉구했다. (AJ 라이브블로그, 05:33:03 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289844",
+   "id": "aj:5289844",
+   "ts": "2026-12-30T14:33:03+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "14:30",
+   "title_es": "AJ: Welcome to our coverage",
+   "title_ko": "AJ: AJ, 쿠바 공습 실시간 보도 시작",
+   "body_ko": "AJ가 전한 바에 따르면, 미국의 쿠바 공습 실시간 보도를 시청해 주셔서 감사한다. AJ는 최신 전개 상황·반응·분석을 계속 제공할 예정이며, 12월 29일 화요일부터의 업데이트는 여기에서 확인할 수 있다. (AJ 라이브블로그, 05:30:00 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289840",
+   "id": "aj:5289840",
+   "ts": "2026-12-30T14:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "05:30",
