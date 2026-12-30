@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T18:32:14+09:00",
+ "updated": "2026-12-30T18:48:32+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "18:45",
+   "title_es": "AJ: Mexico open to granting asylum to Cuban officials: UK media outlet",
+   "title_ko": "AJ: 멕시코, 쿠바 관리 망명 검토…미국과 합의 필요",
+   "body_ko": "멕시코가 쿠바 관리들의 망명을 검토하고 있으며, 미국과의 위기 해결에 도움이 된다면 허용하겠다고 Reuters가 인용한 멕시코 정부 관계자가 밝혔다고 AJ가 전했다. 두 명의 클라우디아 셰인바움 대통령실 관계자는 신원 보호를 이유로 이름을 밝히지 않겠다고 했으며, 이러한 조치는 워싱턴과의 합의에 달려 있다고 말했다. 멕시코는 쿠바와의 역사적 유대와 최대 무역 파트너인 미국과의 관계 사이에서 어려운 균형을 맞추고 있다. (AJ 라이브블로그, 09:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290535",
+   "id": "aj:5290535",
+   "ts": "2026-12-30T18:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "18:30",
