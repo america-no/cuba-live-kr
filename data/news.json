@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T01:31:08+09:00",
+ "updated": "2026-12-31T02:01:38+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "01:45",
+   "title_es": "AJ: Republican Senator Cruz claims Trump did not say Cuba posed ‘imminent threat’",
+   "title_ko": "AJ: 공화당 상원 의원 크루즈, 트럼프 ‘쿠바 위협’ 발언 부인",
+   "body_ko": "공화당 상원 의원 테드 크루즈가 트럼프 대통령이 쿠바를 ‘임박한 위협’이라고 말하지 않았다고 주장했다고 AJ가 전했다. 크루즈는 최근 팟캐스트에서 ‘우리가 방지하려고 행동하고 있는 정보에 기반한 공격이 있었다는 말은 하지 않았다’고 말했다. 한편 트럼프 대통령은 월요일에 쿠바가 미국에 ‘직접적인 위협’을 가하고 있다며, 섬이 ‘비밀리에 무기 프로그램을 구축·개발·시험하고 있다’고 비난했다. 트럼프는 공습 직후 기자회견에서 쿠바가 ‘고도로 정교한’ 무기를 보유하고 있어 몇 분 안에 미국 영토에 도달할 수 있다고 주장했다. (AJ 라이브블로그, 16:45:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291625",
+   "id": "aj:5291625",
+   "ts": "2026-12-31T01:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "01:15",
