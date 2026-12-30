@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T21:01:07+09:00",
+ "updated": "2026-12-30T21:16:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:00",
+   "title_es": "AJ: Air Europa cancels flights to Cuba",
+   "title_ko": "AJ: 에어 유로파, 쿠바행 항공편 전부 취소",
+   "body_ko": "스페인 항공사 에어 유로파가 유럽연합 항공안전청(EASA)의 권고에 따라 1월 4일까지 쿠바 영공을 피하라는 조언을 받아 쿠바행 모든 항공편을 취소했다고 AJ가 전했다. 이 항공사는 평소 마드리드‑아바나 노선으로 주 5편을 운항한다. (AJ 라이브블로그, 12:00:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290746",
+   "id": "aj:5290746",
+   "ts": "2026-12-30T21:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "20:45",
