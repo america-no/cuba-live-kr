@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T21:31:07+09:00",
+ "updated": "2026-12-30T21:46:21+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "21:30",
+   "title_es": "AJ: American public ‘an important source of resistance’, says Cuba’s foreign minister",
+   "title_ko": "AJ: 쿠바 외무장관, 미국 대중 ‘저항의 중요한 원천’ 주장",
+   "body_ko": "쿠바 외무장관 브루노 로드리게스(외교장관)는 이번 주 공습 이후 미국이 자국을 상대로 ‘심리전’을 벌이고 있다고 비난했다고 AJ가 전했다. 그는 X에 올린 글에서 ‘불법·부당한’ 공격이 ‘미국 정부가 우리를 공격할 권리가 무엇인가’라는 논쟁을 촉발했다고 밝혔다. 또한 워싱턴이 ‘미국 대중 자체가 쿠바에 대한 군사적 침략 정책에 저항하는 중요한 원천’이라고 지적했으며, ‘신뢰를 무너뜨리고 취약감을 조장하려는 협조된 작전’이 진행되고 있다고 주장했다. (AJ 라이브블로그, 12:30:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290794",
+   "id": "aj:5290794",
+   "ts": "2026-12-30T21:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "21:15",
