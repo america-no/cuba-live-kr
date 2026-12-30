@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T06:46:09+09:00",
+ "updated": "2026-12-31T07:31:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "07:15",
+   "title_es": "AJ: Pompeo says Cuban ties to global ‘terror regimes’ justifies ‘noble’ US response",
+   "title_ko": "AJ: 폼페오, 쿠바와 전 세계 ‘테러 정권’ 연계 주장… ‘고귀한’ 미국 대응 정당화",
+   "body_ko": "전 CIA 국장 겸 전 미국 국무장관인 마이크 폼페오는 쿠바에 대한 군사 공격이 ‘전 세계 테러 정권’과 연계된 정권에 맞서는 것이라고 주장했다고 AJ가 전했다. 그는 ‘이는 단순히 쿠바 정부만의 문제가 아니라 러시아와 중국이 이 섬에서 스파이 활동을 하고, 이란으로부터 무기를 구매하는 등 전 세계적인 위협과 깊이 연결돼 있다’며 미국의 대응을 ‘고귀하고 완벽한 목표’라고 설명했다. 또한 폼페오는 미국이 이 정권이 무기 체계를 확대하지 못하도록 계속 견제해야 한다고 덧붙였다. (AJ 라이브블로그, 22:15:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292394",
+   "id": "aj:5292394",
+   "ts": "2026-12-31T07:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "06:45",
