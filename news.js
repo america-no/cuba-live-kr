@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T02:57:13+09:00",
+ "updated": "2026-12-31T03:31:10+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "03:15",
+   "title_es": "AJ: Cuba’s FM slams Shield of the Americas meeting as ‘complicity’",
+   "title_ko": "AJ: 브루노 로드리게스 외교장관, ‘아메리카 방패’ 회의 ‘공모’ 비난",
+   "body_ko": "쿠바 외교장관 브루노 로드리게스(외교장관)가 미국 대통령 마라라고 별장에서 화요일에 열린 ‘아메리카 방패’ 회의가 쿠바에 대한 폭력적 공격에 대한 ‘공모’라고 비난했다고 AJ가 전했다. 그는 X에 ‘돈과 위협, 부패한 통치자들의 야망이라는 권력과 영향력으로 미국 정부가 마라라고 별장에서 회의를 소집했다’며, 이 모임이 ‘반구 내 일부 정부의 공모나 매수를 통해 쿠바에 대한 범죄적 침략을 강요하려는 단 하나의 목적’이라고 지적했다. 이어 ‘역사는 배신과 복종, 비겁함에 책임을 질 사람들을 심판할 것’이라고 덧붙였다. 한편 미국과 ‘아메리카 방패’ 참가국들은 아바나의 군사 역량에 대한 미국 안보 우려를 인정하는 공동 선언에 서명했으며, 2026년 12월 29일 플로리다주 팜비치 마라라고 리조트에서 저녁 식사에 참석한 것으로 AFP가 보도했다. (AJ 라이브블로그, 18:15:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291726",
+   "id": "aj:5291726",
+   "ts": "2026-12-31T03:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "02:55",
