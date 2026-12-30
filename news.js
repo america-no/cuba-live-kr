@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T06:16:21+09:00",
+ "updated": "2026-12-31T06:46:09+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "06:45",
+   "title_es": "AJ: Senior Cuban official says no formal negotiations with US taking place",
+   "title_ko": "AJ: 쿠바 외교부 차관, 미국과 공식 협상 없다고 밝혀",
+   "body_ko": "쿠바 외교부 차관 카를로 데 코시오가 현재 쿠바와 미국 사이에 공식 협상이나 체계적인 대화가 진행되고 있지 않다고 밝혔다고 AJ가 전했다. 그는 X에 올린 글에서 양측이 과거에 ‘쿠바는 대화를 통해 차이를 해결하려 한다’는 입장으로 대화를 나눈 적이 있다고 언급했다. (AJ 라이브블로그, 21:45:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292295",
+   "id": "aj:5292295",
+   "ts": "2026-12-31T06:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "06:15",
