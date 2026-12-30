@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T06:01:45+09:00",
+ "updated": "2026-12-31T06:16:21+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,19 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "06:15",
+   "title_es": "AJ: US senator presses Polymarket to reveal data on suspicious betting linked to strikes",
+   "title_ko": "AJ: 리처드 블루멘탈 상원의원, 폴리마켓에 쿠바 공습 베팅 자료 공개 촉구",
+   "body_ko": "민주당 상원의원 리처드 블루멘탈이 미국의 쿠바 공습과 연계된 의심스러운 베팅에 대한 ‘우려스러운 보고’ 자료를 폴리마켓이 공개하도록 요구했다고 AJ가 전했다. 블루멘탈은 예측 시장 분석 업체 BETINT의 보고서를 인용해 폴리마켓이 ‘트럼프 행정부의 군사 공습, 이번에는 쿠바를 앞두고 잠재적 내부자 베팅을 조장한’ 것으로 보인다고 지적했다. 그는 폴리마켓 CEO이자 설립자인 쉐인 코플란에게 미국 안보와 관련된 내부자 베팅을 방지하지 못한 ‘전반적인 실패’에 대한 정보를 요구하는 서한을 보냈다. 블루멘탈은 “폴리마켓은 이란·베네수엘라 공습 시에도 국가 안보 정보를 악용해 전쟁 베팅을 중단하지 않았다”고 강조하며, 과거 마두로 납치 작전에 연루된 미군이 폴리마켓 거래로 40만 달러 이상을 부당 이득을 본 사례를 언급했다. 그는 “다시 한 번 내부자라 추정되는 이들이 트럼프의 불법 전쟁에서 이익을 챙기고 있다. 폴리마켓이 의심스러운 쿠바 베팅에 대한 사실을 공개하고 전쟁·사망·재해와 관련된 모든 베팅을 중단할 것을 요구한다”고 밝혔다. (AJ 라이브블로그, 21:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292218",
+   "x_post": "다시 한 번, 내부자라 추정되는 이들이 트럼프의 불법 전쟁에서 이익을 챙기고 있다. 나는 폴리마켓이 의심스러운 쿠바 베팅에 대한 사실을 공개하고 전쟁·사망·재해와 관련된 모든 베팅을 중단할 것을 요구한다 — 리처드 블루멘탈 (상원의원)(@SenBlumenthal), 2026년 12월 30일",
+   "id": "aj:5292218",
+   "ts": "2026-12-31T06:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "05:45",
