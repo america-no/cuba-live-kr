@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T20:16:14+09:00",
+ "updated": "2026-12-30T20:31:09+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "20:30",
+   "title_es": "AJ: WATCH: Amsterdam protesters condemn US military strikes on Cuba",
+   "title_ko": "AJ: 암스테르담 시위대, 미국 쿠바 공습 규탄",
+   "body_ko": "암스테르담(네덜란드) 미국 영사관 앞에서 시위대가 ‘hand off Cuba’ 구호를 외치며 미국의 쿠바 공습을 규탄했다고 AJ가 전했다. 시위 영상이 아래에 공개되었다. (AJ 라이브블로그, 11:30:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290685",
+   "id": "aj:5290685",
+   "ts": "2026-12-30T20:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "20:15",
+   "title_es": "AJ: What is Cuba’s ‘War of the Whole People’?",
+   "title_ko": "AJ: 쿠바, ‘전 국민 전쟁’ 교리 내용 밝혀",
+   "body_ko": "쿠바의 공식 군사 교리는 섬 방어를 모든 시민의 책임으로 규정한다는 점을 AJ가 전했다. 2019년 헌법 제217조는 국가 방위 전략이 ‘전 국민 전쟁’에 기반한다고 명시한다. 정규군, 예비군, 민병대, 동네 협의회·민방위당국이 각각 역할을 맡는다. 캐나다 군사 사학자 할 클레팍은 이 교리의 목표가 공격을 너무 비용이 많이 들게 하여 어떤 이득도 ‘비교도 안 될 정도’로 만들려는 것이라고 설명했다. 교리 하에서는 단일 전선이 없으며, 군은 일요일에 적이 있는 곳마다 저항을 조직해 침공군이 후방을 확보하지 못하도록 할 것이라고 밝혔다. 같은 방위 협의회 네트워크는 자연재해 대응에도 핵심 역할을 한다. 현재 쿠바는 전시 행정 체계 일부를 가동했지만, 공식적인 전시 선언이나 전면 동원은 아직 발표되지 않았다. (AJ 라이브블로그, 11:15:00 UTC)",
+   "tag": "분석",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290657",
+   "id": "aj:5290657",
+   "ts": "2026-12-30T20:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "20:00",
