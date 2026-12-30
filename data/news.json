@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T08:01:27+09:00",
+ "updated": "2026-12-31T08:30:00+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "08:15",
+   "title_es": "AJ: WATCH: Cuban state media broadcasts building damaged in US attack",
+   "title_ko": "AJ: 미국 대통령, '정밀 폭탄 32발' 쿠바 무기 프로그램 제거 선언",
+   "body_ko": "쿠바 국영 TV가 월요일 아바나에 대한 미국 군사 공격으로 손상된 건물 영상을 방송했다고 AJ가 전했다. 쿠바 당국은 해당 건물이 쿠바 군대의 조리기구를 생산하던 시설이라고 밝혔다. 미국 대통령 도널드 트럼프는 32발의 정밀 폭탄이 쿠바의 공격 무기 프로그램을 ‘제거’했다고 주장했다. (AJ 라이브블로그, 23:15:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292629",
+   "id": "aj:5292629",
+   "ts": "2026-12-31T08:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "07:45",
