@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T21:46:21+09:00",
+ "updated": "2026-12-30T22:01:40+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:00",
+   "title_es": "AJ: If you’re just joining us",
+   "title_ko": "AJ: 브루노 로드리게스 외교장관, 미국을 ‘심리전’ 비난",
+   "body_ko": "쿠바 외교장관 브루노 로드리게스가 이번 주 공습 이후 미국이 ‘심리전’을 벌이고 있다며 X에 ‘불법·부당’이라고 비난했다고 AJ가 전했다. 로마 교황 레오 XIV는 바티칸에서 순례자들과 대화 중 쿠바와 미국이 ‘건설적 대화’를 진행할 것을 촉구했다. 베이징은 아바나의 독립과 자주성을 지지한다며 워싱턴이 추가 긴장을 피하고 대화로 복귀하라고 요구했다. 독일 정부 대변인은 베를린 기자회견에서 현재까지 제시된 정보만으로는 미국 군사 공습이 국제법에 부합한다고 결론짓지 못한다며 우려를 표명했다. 미국 연방항공청(FAA)은 플로리다 해협에 군사 경보 구역 W‑174C를 연속 이틀 밤새 활성화했다. (AJ 라이브블로그, 13:00:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290969",
+   "id": "aj:5290969",
+   "ts": "2026-12-30T22:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "21:45",
+   "title_es": "AJ: What are Marco Rubio’s ties to Cuba?",
+   "title_ko": "AJ: 마르코 루비오, 쿠바와 개인적 연관성 강조",
+   "body_ko": "월요일 공격 이후 루비오가 두 번째로 국가에 연설하며 쿠바를 ‘실패 국가’라 규정하고, 아바나가 미국 국가 안보에 위험을 초래한다며 ‘해결이 필요하다’고 말했다고 AJ가 전했다. 루비오는 쿠바 이민자 가정 출신으로 1956년 미국에 입국한 부모님의 아들이다. 그는 마이애미에서 자라며 120만 명에 달하는 쿠바계 주민이 거주하는 지역 사회와 함께 성장했다. 전문가들은 그의 반공주의가 이곳에서 형성됐다고 평가한다. 루비오는 할아버지 페드로 빅터 가르시아가 쿠바를 탈출해 공산주의 정부에 반대한 영향을 크게 받았다고 밝힌 바 있다. 2012년 회고록 『An American Son』에서 그는 쿠바 망명군을 이끌어 카스트로 정권을 전복하고 ‘자유 쿠바의 대통령’이 되겠다는 꿈을 적었다. (AJ 라이브블로그, 12:45:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290867",
+   "id": "aj:5290867",
+   "ts": "2026-12-30T21:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "21:30",
