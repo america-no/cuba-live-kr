@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T23:16:02+09:00",
+ "updated": "2026-12-30T23:31:08+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:20",
+   "title_es": "AJ: Cuba’s president accuses Argentina, Colombia of ‘voting for barbarism’ at UN",
+   "title_ko": "AJ: 디아스카넬 대통령, 아르헨티나·콜롬비아 ‘야만주의 표결’ 비난",
+   "body_ko": "쿠바 대통령 미겔 디아스카넬은 라디오 레벨데와의 인터뷰에서 화요일 유엔 안전보장이사회 비상회의에서 아르헨티나와 콜롬비아가 워싱턴을 지지하고 ‘야만주의에 투표’했다고 비난했다. 그는 대부분의 참석국이 미국의 공격을 규탄한 가운데 양국이 미국을 편들었다고 지적했다. 콜롬비아는 쿠바에 ELN(국가해방군) 지도부가 존재한다는 주장에 근거해 이번 공습을 지지했으며, 아르헨티나의 하비에르 밀레이 대통령은 이번 작전을 ‘탁월하다’고 환영했다고 전했다. AJ가 전했다. (AJ 라이브블로그, 14:20:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291183",
+   "id": "aj:5291183",
+   "ts": "2026-12-30T23:20:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "23:10",
