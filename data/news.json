@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T04:01:34+09:00",
+ "updated": "2026-12-31T04:31:31+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "04:15",
+   "title_es": "AJ: US senator warns strikes on Cuba may embolden China to act against Taiwan",
+   "title_ko": "AJ: 마크 워너 상원의원, 쿠바 공습이 중국의 대만 행동을 부추길 수 있다 경고",
+   "body_ko": "민주당 상원의원 마크 워너가 월요일 쿠바에 대한 공습이 다른 국가들의 군사 행동을 촉진할 수 있다고 경고했다고 AJ가 전했다. 워너는 X에 올린 영상 메시지에서 “점점 더 많은 학자들이 이번 사태가 중국에게 대만을 공격할 완벽한 이유가 될 것이라고 말한다”며, “북한도 미국이 쿠바·베네수엘라 등 국제법을 무시하고 임의로 공격하는 태도를 보이기 때문에 군사 확대를 정당화하고 있다”고 밝혔다. 그는 민주당이 1월 3일 양원 의석을 장악하는 날이 빨리 왔으면 좋겠다고 덧붙였다. (AJ 라이브블로그, 19:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291819",
+   "id": "aj:5291819",
+   "ts": "2026-12-31T04:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "03:45",
