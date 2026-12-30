@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T07:31:04+09:00",
+ "updated": "2026-12-31T08:01:27+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "07:45",
+   "title_es": "AJ: ‘Profiting off war is corruption’: Democrats vow to stop US attacks on Cuba, Iran",
+   "title_ko": "AJ: 민주당, ‘전쟁 수익은 부패’…쿠바·이란 공습 중단 촉구",
+   "body_ko": "미국 하원의원 로버트 가르시아가 민주당이 트럼프 행정부가 쿠바와 이란에서 전쟁 수익을 얻거나 정권 교체를 시도하지 못하도록 할 것이라고 밝혔다고 AJ가 전했다. 가르시아는 MS NOW와의 인터뷰에서 ‘이 행정부가 베네수엘라에 대해 시도하고 있는 것과 같은 방식으로 쿠바에서도 전쟁으로 이익을 얻으려는 일을 막아야 한다’고 말했다. 그는 또 워싱턴이 베네수엘라 정권 교체를 시도했지만 ‘결과가 없었다’고 지적했다. 민주당은 1월 3일 하원·상원을 장악해 양원 위원회 의장을 맡게 된다. (AJ 라이브블로그, 22:45:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292528",
+   "id": "aj:5292528",
+   "ts": "2026-12-31T07:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "07:15",
