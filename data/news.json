@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T02:01:38+09:00",
+ "updated": "2026-12-31T02:31:10+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "02:15",
+   "title_es": "AJ: Democratic senator says Trump views Cuba as ‘development opportunity’",
+   "title_ko": "AJ: 민주당 상원의원 머피, 트럼프가 쿠바를 ‘개발 기회’로 본다 주장",
+   "body_ko": "민주당 상원의원 크리스 머피가 트럼프 대통령이 쿠바를 사유화 가능한 부동산·카지노 기회로 보고 있다고 주장했다고 AJ가 전했다. 머피는 USA TODAY 보도에 대해 X에 '여기서 카지노·부동산 측면을 과소평가하면 위험하다'고 적었다. 보도에 따르면 트럼프 행정부는 쿠바의 주요 국영 산업을 민영화하도록 압박하고 있으며, 한 제안에서는 정부가 운영하던 일부 산업을 민간에 넘기겠다고 했다. 트럼프 가족 기업은 2008년에 쿠바에서 상표를 등록했으며, 에릭 트럼프는 7월 기자회견에서 '쿠바는 세계 최고의 해변을 가지고 있어 미국에게는 믿을 수 없는 잠재력이 있다'고 말했다. 이번 주 폭격과 직접적인 상업적 동기와는 증거가 없지만, 머피는 트럼프 가족의 쿠바 관심이 우려를 낳고 있다고 지적했다. (AJ 라이브블로그, 17:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291666",
+   "id": "aj:5291666",
+   "ts": "2026-12-31T02:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "01:45",
