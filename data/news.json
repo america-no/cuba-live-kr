@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T17:31:48+09:00",
+ "updated": "2026-12-30T17:48:43+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:30",
+   "title_es": "AJ: Cuban opposition group shares video it says shows leader’s detention",
+   "title_ko": "AJ: 쿠바 민주전환협의회, 지도자 구금 영상 공개",
+   "body_ko": "AJ가 전했다. 저명한 반체제 인사 마누엘 쿠에스타 모루아가 미국 공습 이후 구금된 7명 중 한 명이라고 활동가 단체가 밝혔으며, 쿠에스타 모루아가 이끄는 쿠바 민주전환협의회가 아바나에서 그가 구금된 모습을 담은 영상을 공개했다. 영상은 인근 주택 상층에서 촬영된 것으로 보이며, 로이터는 위성 사진으로 위치를 확인했지만 날짜는 확인하지 못했고 월요일 이전 버전은 찾지 못했다고 전했다. 협의회 관계 2명은 로이터에 쿠에스타 모루아가 월요일 새벽 미국 공습 직후 구금됐으며 화요일 오후에도 행방이 묘연하다고 말했다. 이번 공격으로 반체제 인사들이 미국과 협력했다는 혐의로 다시 탄압당할 우려가 커졌다. (AJ 라이브블로그, 08:30:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290268",
+   "id": "aj:5290268",
+   "ts": "2026-12-30T17:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "17:15",
