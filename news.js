@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T15:02:09+09:00",
+ "updated": "2026-12-30T15:16:03+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "15:00",
+   "title_es": "AJ: More than 100 US-based experts slam attack on Cuba as ‘manifestly unlawful’",
+   "title_ko": "AJ: 미국 기반 전문가 100명 이상, 쿠바 공격 ‘명백히 불법’ 규탄",
+   "body_ko": "학계·법조계·전직 정부 관계자를 포함한 국제법 전문가들은 미국의 쿠바 공격 및 그 확대 위협에 ‘법적 근거가 전혀 없다’고 AJ가 전했다. Just Security가 게재한 성명에서 전문가들은 트럼프 대통령이 제시한 공격 정당성을 일축하며, 그의 발언 중 어느 것도 쿠바가 현재 혹은 임박한 무력 공격을 하고 있다고 주장하거나 암시하지 않는다라고 지적했다. 성명은 이어 ‘한 국가가 다른 국가에 ‘잠재적으로’ 사용될 수 있는 무기를 보유하거나 개발하고 있다는 사실만으로는 후자가 전자를 향해 무력을 사용할 법적 근거가 되지 않는다. 만약 이것이 기준이라면 전 세계 국가들이 마음대로 서로를 공격할 수 있게 된다’고 덧붙였다. (AJ 라이브블로그, 06:00:10 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5289932",
+   "id": "aj:5289932",
+   "ts": "2026-12-30T15:00:10+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "14:45",
