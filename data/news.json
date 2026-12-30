@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T23:01:08+09:00",
+ "updated": "2026-12-30T23:16:02+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "23:10",
+   "title_es": "AJ: US policy towards Cuba driven by pursuit of hegemony, says Diaz-Canel",
+   "title_ko": "AJ: 디아스카넬 대통령, 미국 대쿠바 정책 ‘패권·자원 장악’ 목적",
+   "body_ko": "쿠바 대통령 미겔 디아스카넬은 미국의 쿠바 정책이 패권과 지배 추구, 자원 장악을 노리는 기업 엘리트의 이익, 그리고 쿠바계 미국인 ‘마피아’라 부르는 정치적 야망에 기반한다고 비판했다고 AJ가 전했다. 그는 라디오 레벨데와의 인터뷰에서 트럼프 행정부가 반복적으로 거짓말에 의존해 왔다며, 이러한 이해관계가 미국·쿠바 주민들을 대변하지 못한다는 점을 강조했다. (AJ 라이브블로그, 14:10:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291158",
+   "id": "aj:5291158",
+   "ts": "2026-12-30T23:10:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "23:00",
+   "title_es": "AJ: Cuba’s president says US claims of drone threat are ‘ridiculous’",
+   "title_ko": "AJ: 디아스카넬 대통령, 미 드론 위협 주장 ‘터무니없다’",
+   "body_ko": "쿠바 대통령 미겔 디아스카넬은 아바나에 대한 미국의 공습이 가스레인지·냄비 등 가전제품을 조립하던 민간 공장을 파손했다고 부인하며, 미 측이 드론·미사일 프로그램을 겨냥했다고 주장하는 것을 ‘터무니없다’고 일축했다고 AJ가 전했다. 디아스카넬은 쿠바 라디오 레벨데와의 인터뷰에서 미국이 제시한 쿠바 드론 위협이 상업용 소형 모델에 불과해 무게·크기·비행거리 모두 제한적이라고 주장했다. 그는 파손된 시설 중 일부가 가정용 스토브와 냄비·프라이팬을 생산한다는 점을 현장 직원들의 말을 인용해 강조했다. (AJ 라이브블로그, 14:00:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291116",
+   "id": "aj:5291116",
+   "ts": "2026-12-30T23:00:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "22:45",
