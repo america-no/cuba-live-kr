@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T16:31:04+09:00",
+ "updated": "2026-12-30T17:01:30+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,30 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "16:45",
+   "title_es": "AJ: US aviation authority activates military warning area near Cuba",
+   "title_ko": "AJ: 미 연방항공청, 쿠바 인근 군사경보구역 활성화",
+   "body_ko": "미 연방항공청(FAA)이 플로리다 해협에 위치한 군사경보구역 W-174C를 두 차례 밤새도록 가동했다고 AJ가 전했다. 마이애미 항공경로교통관제센터는 고도 5,000피트에서 35,000피트(1.5km~10.7km)까지 적용된다는 점을 알렸다. 첫 통보는 수요일 04:01~08:00 GMT, 두 번째는 목요일 04:01~11:30 GMT에 시행된다. 경보구역은 위험한 군사활동을 알리는 것이며 영공을 폐쇄하지는 않는다. 동시에 비상명령으로 미국 운항사는 수요일 19:00 GMT까지 쿠바 상공 운항이 금지돼, 월요일 07:00 GMT에 시작된 36시간 가량의 전면 금지 조치가 축소됐다. (AJ 라이브블로그, 07:45:00 UTC)",
+   "tag": "항공/물류",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290186",
+   "id": "aj:5290186",
+   "ts": "2026-12-30T16:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
+  },
+  {
+   "time": "16:30",
+   "title_es": "AJ: China urges US to heed ‘voice of international community’ on Cuba",
+   "title_ko": "AJ: 중국, 미국에 쿠바 ‘국제사회 목소리’ 따르라 촉구",
+   "body_ko": "중국 외교부는 쿠바 사태와 관련해 미국이 ‘국제사회 목소리’를 따르라고 촉구했다고 AJ가 전했다. 이 발언은 화요일 열린 유엔 안전보장이사회 긴급회의 이후 나온 것으로, 회의에서 여러 회원국이 미국의 공습을 국제법 위반이라고 규탄했다. (AJ 라이브블로그, 07:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290143",
+   "id": "aj:5290143",
+   "ts": "2026-12-30T16:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "16:15",
