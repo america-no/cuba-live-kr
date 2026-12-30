@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T22:31:18+09:00",
+ "updated": "2026-12-30T22:46:12+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:30",
+   "title_es": "AJ: Could other Latin American countries help broker talks with Washington?",
+   "title_ko": "AJ: 라틴아메리카, 워싱턴과 대화 중재 가능성 제시",
+   "body_ko": "“라틴아메리카 내 분열이 심해 통합된 목소리나 협상 지원 의지를 갖기 어렵다”고 비니시우스 마리아노 데 카르발류가 말했다고 AJ가 전했다. 그는 “한편으로는 브라질·멕시코·우루과이 등은 공습을 강력히 규탄하고, 반면 아르헨티나와 콜롬비아는 공격을 찬양했다”고 덧붙였다. 또한 이 분열이 워싱턴과 해당 국가들의 관계 차이를 반영하며, 미국이 쿠바와의 대화에서 이들 국가를 중재자로 고려하기 어려울 것이라고 설명했다. (AJ 라이브블로그, 13:30:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290891",
+   "id": "aj:5290891",
+   "ts": "2026-12-30T22:30:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "22:15",
