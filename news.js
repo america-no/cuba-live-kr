@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T20:31:09+09:00",
+ "updated": "2026-12-30T21:01:07+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "20:45",
+   "title_es": "AJ: More from Cuba’s deputy foreign minister",
+   "title_ko": "AJ: 카를로스 페르난데스·데 코시오: '미 UN 대사, 아동 같은 변명'",
+   "body_ko": "카를로스 페르난데스·데 코시오가 X에 올린 글에서 미 유엔 대사 마이크 월츠를 비판했다고 AJ가 전했다. 그는 월츠가 유엔 안보리에서 ‘쿠바와 후티’에 대해 주장한 내용을 이해하지 못했을 수 있다며, ‘아무런 변명이 불가능한 일을 정당화하려는 변명 찾기에 매달리는 어린아이’에 비유했다. 이어 ‘범죄를 설명하려는 시도’라고 덧붙였다. (AJ 라이브블로그, 11:45:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290749",
+   "id": "aj:5290749",
+   "ts": "2026-12-30T20:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "20:30",
