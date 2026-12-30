@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T16:01:25+09:00",
+ "updated": "2026-12-30T16:31:04+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "16:15",
+   "title_es": "AJ: US House Democrats to vote on Cuba war powers resolution",
+   "title_ko": "AJ: 미 하원 민주당, 쿠바 전쟁권 결의안 투표 예정",
+   "body_ko": "미 하원 민주당이 쿠바에 대한 군사 행동을 차단하는 전쟁권 결의안에 대한 본회의 투표를 화요일에 잡았다고 AJ가 전했다. 차기 하원 외교위원회 위원장 겸 뉴욕 민주당 의원 그레고리 믹스는 MS NOW와의 인터뷰에서 ‘우리는 상원 측 코언스 상원의원과 협력하고 있다… 결의안을 통과시킬 것이며 대통령 책상에 올릴 것이다. 그는 거부권을 행사할 것으로 예상한다’고 말했다. 믹스는 또한 공화당이 ‘11월 3일 미국 국민의 뜻을 들었는지’ 확인할 기회가 될 것이며, 도널드 트럼프 대통령의 거부권을 무효화하려면 양원 3분의 2 찬성이 필요하다고 덧붙였다. 120번째 미국 의회는 1월 3일 개회한다. (AJ 라이브블로그, 07:15:00 UTC)",
+   "tag": "미국정치",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290007",
+   "id": "aj:5290007",
+   "ts": "2026-12-30T16:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "16:00",
