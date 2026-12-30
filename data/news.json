@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T05:31:05+09:00",
+ "updated": "2026-12-31T06:01:45+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "05:45",
+   "title_es": "AJ: If you’re just joining us",
+   "title_ko": "AJ: 독일·스위스·쿠바 외교부, 미국 쿠바 공습 국제법 위반 규탄",
+   "body_ko": "독일 정부는 현재까지 제시된 정보를 바탕으로 미국의 쿠바 공습이 ‘국제법에 부합하지 않는다’고 결론지었다고 AJ가 전했다. 스위스는 미국과 쿠바 사이의 중재를 요청받을 경우 지원하겠다고 제안했다. 쿠바 외교부는 화요일 트럼프 마라라고 별장에서 열린 ‘아메리카 방패’ 회의를 비판하며, 회의가 회원국들에게 미국의 쿠바 침략에 대한 ‘공모’를 강요하려는 목적이라고 밝혔다. 베네수엘라 야당 인사 마리아 마차도는 이번 미국 군사 행동을 ‘역사적’이라며 쿠바 정부가 베네수엘라 군과 보안기관에 침투했다고 증거 없이 주장했다. 유엔 인권 전문가 그룹은 이번 공격을 ‘주권 국가에 대한 침략 행위이며 유엔 헌장 위반’이라고 규탄했다. (AJ 라이브블로그, 20:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292038",
+   "id": "aj:5292038",
+   "ts": "2026-12-31T05:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "05:15",
