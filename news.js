@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T17:16:48+09:00",
+ "updated": "2026-12-30T17:31:48+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "17:15",
+   "title_es": "AJ: ‘We cannot continue like this’: Cubans living near military sites fear new US attacks",
+   "title_ko": "AJ: 군사시설 인근 쿠바인, ‘이대로는 못 살아’ 미국 공격 우려",
+   "body_ko": "쿠바 수도 아바나의 군사산업 단지에 대한 공습이 있은 지 이틀 만에, 군사시설 인근에 사는 쿠바인들이 미국의 추가 공격을 우려하고 있다라고 AJ가 전했다. 아바나 엘팡기토 지역에 있는 국립특수여단 기지 옆에 사는 카를로스 차라 씨는 “우리는 여기서 살고 있다. 이번 사태 이후 위험에 처했다. 여기서 공격이 일어나면 파괴적일 것”이라며 떠날 여유가 없다고 말했다. 이웃인 마이렐리스 레이바도 “무언가 일어나면 지금이라도 일어나길 바란다. 이대로는 못 살아”라고 두려움을 표했다. 미국의 석유 공급 제한은 이미 장기적인 정전, 식량·의료품 공급 차질, 보건체계 압박을 초래했다. 워싱턴은 이번 공습이 무기 개발 프로그램을 겨냥했다고 주장했지만, 쿠바는 이를 부인했다. 부상자였던 아르만도 이즈나가 페레즈는 현지 국영 텔레비전에 “이곳은 일상용 냄비·캐서롤·주전자·스토브 등 쿠바인들의 생활용품을 만든다”고 전했다. 아바나 대학교의 파비오 페르난데스 교수는 이번 공격이 협상 교착을 의미한다며 “우리는 갈등이 확대될 조짐을 보이고 있다”고 말했다. (AJ 라이브블로그, 08:15:00 UTC)",
+   "tag": "시민사회",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290231",
+   "id": "aj:5290231",
+   "ts": "2026-12-30T17:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "17:00",
