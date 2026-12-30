@@ -1,6 +1,6 @@
 window.NEWS_DATA = {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T05:01:12+09:00",
+ "updated": "2026-12-31T05:31:05+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@ window.NEWS_DATA = {
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "05:15",
+   "title_es": "AJ: Cuba’s envoy to UN denies talks with US before, during or after strikes",
+   "title_ko": "AJ: 쿠바 UN대사, 미국과 대화 없다고 부인",
+   "body_ko": "쿠바 UN대사 에르네스토 소베론 구즈만은 아바나가 미국과 공습 전·중·후에 대화를 나눈 적이 없다고 밝혔다고 AJ가 전했다. 그는 월요일 유엔 본부에서 발표한 성명에서 미국과의 외교적 논의가 전혀 없었다고 ‘명백히’ 부인했다. 이어 블룸버그 텔레비전 인터뷰에서 트럼프 행정부가 쿠바가 비밀리에 공격 무기 프로그램을 개발하고 있다며 미국에 직접적인 위협이 될 수 있다고 주장하는 것을 부인하며, “쿠바는 미국을 공격할 어떠한 공격 군사력도 보유하거나 개발한 적이 없으며, 정당한 자위권을 가지고 준비돼 있다”고 강조했다. (AJ 라이브블로그, 20:15:00 UTC)",
+   "tag": "쿠바정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291949",
+   "id": "aj:5291949",
+   "ts": "2026-12-31T05:15:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "04:45",
