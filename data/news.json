@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T22:46:12+09:00",
+ "updated": "2026-12-30T23:01:08+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "22:45",
+   "title_es": "AJ: UN rights experts condemn US strikes as ‘act of aggression’",
+   "title_ko": "AJ: UN 인권전문가들, 쿠바 공습 ‘침략 행위’ 규탄",
+   "body_ko": "유엔 인권전문가단체가 미국의 쿠바 공습을 ‘가장 강경한 어조’로 규탄했다고 AJ가 전했다. 이들은 아바나 항구에 대한 공격을 ‘주권 국가에 대한 침략 행위이며 유엔 헌장 위반’이라고 서한에서 밝혔다. ‘무기의 단순 보유는 군사적 공격도, 초강대국에 대한 위협도 아니다’라고 덧붙였으며, 미국의 연료 봉쇄는 ‘인구에게 생활과 건강을 유지할 수 있는 수단을 박탈하는 행위’라며 정당화될 수 없다고 비판했다. 또한 군사 공습이 유엔 및 다자 체제를 약화시킨다고 경고하고, 미국이 ‘강제와 협박이 아닌 외교와 대화’로 분쟁을 해결할 것을 촉구했다. (AJ 라이브블로그, 13:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5291042",
+   "id": "aj:5291042",
+   "ts": "2026-12-30T22:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "22:30",
