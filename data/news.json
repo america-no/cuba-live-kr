@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-30T19:31:30+09:00",
+ "updated": "2026-12-30T20:02:22+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "19:45",
+   "title_es": "AJ: What was Pete Hegseth’s role in the US strikes on Cuba?",
+   "title_ko": "AJ: 피트 헤그세스, 쿠바 공습 주도…미 남부사령부 담당",
+   "body_ko": "피트 헤그세스는 펜타곤 수장으로 대통령의 최고 군사 고문 역할을 맡고 있다”고 AJ가 전했다. 그는 미국 법에 따라 군사 옵션을 제시하고, 작전 계획을 검토·승인하며, 병력과 자원을 배분한다. 대통령이 공격 명령을 국방장관에게 전달하면 장관은 보통 해당 작전을 담당하는 전투 사령관에게 지시한다. 헤그세스는 쿠바 공습에서 남부사령부(SOUTHCOM)가 작전을 주도했다고 밝혔다. 그는 월요일 텔레비전 연설에서 “이번 경우는 미국 이익이 위협받았다”고 말했다. 또한 그는 국가안전보장회의·정보기관·국무부와 협력해 사후 대응을 조율한다. (AJ 라이브블로그, 10:45:00 UTC)",
+   "tag": "미국정부",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5290632",
+   "id": "aj:5290632",
+   "ts": "2026-12-30T19:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "19:25",
