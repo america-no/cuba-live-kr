@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T09:01:39+09:00",
+ "updated": "2026-12-31T09:16:23+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "08:59",
+   "title_es": "AJ: Thank you for joining us",
+   "title_ko": "AJ: AJ, 페이지 종료… 쿠바 보도 지속",
+   "body_ko": "이 페이지는 곧 종료되지만 쿠바 사태에 대한 보도는 여기서 계속될 것이라고 AJ가 전했다 (AJ 라이브블로그, 23:59:00 UTC)",
+   "tag": "속보",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292786",
+   "id": "aj:5292786",
+   "ts": "2026-12-31T08:59:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "08:45",
