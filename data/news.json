@@ -1,6 +1,6 @@
 {
  "source": "Cubadebate (쿠바 국영 매체) — 원문: http://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/",
- "updated": "2026-12-31T08:30:00+09:00",
+ "updated": "2026-12-31T09:01:39+09:00",
  "timezone_note": "시각은 한국시간(KST, UTC+9). 쿠바 현지 시각(UTC-4)은 +13시간, AJ(UTC)는 +9시간 변환.",
  "items": [
   {
@@ -11,6 +11,18 @@
    "tag": "속보",
    "src": "cubadebate",
    "source_url": "https://www.cubadebate.cu/noticias/2026/12/28/trump-anuncia-ataque-de-ee-uu-contra-el-puerto-de-la-habana/"
+  },
+  {
+   "time": "08:45",
+   "title_es": "AJ: Here’s what happened today",
+   "title_ko": "AJ: 미국·쿠바 관계, 오늘 주요 전개 정리",
+   "body_ko": "오늘 라이브 페이지를 마감하며 이날 주요 전개를 정리했다고 AJ가 전했다. 쿠바 관계자들은 쿠바와 미국 간에 공식 협상이 진행되고 있지 않다고 밝혔다. 도널드 트럼프 대통령은 미국이 아바나와 ‘매우 좋은 대화’를 진행 중이라고 말했다. 민주당 상원의원 리처드 블루멘탈은 폴리마켓이 쿠바 공습과 연계된 의심스러운 베팅 보고에 대한 정보를 공개하도록 요구했다. 미국 연방항공청(FAA)은 동부 쿠바 영공에 대한 미국 항공사 운항 금지를 1월 1일 동부표준시 오후 2시(그리니치 평균시 19시)까지 연장했다. 민주당은 이번 미국 공격이 다른 국가들의 군사 행동을 촉진할 수 있다며, 트럼프 행정부가 전쟁 이익을 챙기거나 쿠바·이란 정권 전복을 추구하지 못하도록 하겠다고 경고했다. 전 CIA 국장 겸 전 국무장관 마이크 폼페오 전 장관은 하바나가 전 세계 ‘테러 정권’과 연계돼 있다며 이번 군사 작전을 옹호했다. 독일은 다른 EU 국가들과 함께 미국의 쿠바 공격에 대한 법적 근거가 없다고 판단했다고 밝혔다. (AJ 라이브블로그, 23:45:00 UTC)",
+   "tag": "국제반응",
+   "src": "aljazeera",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders#update-5292746",
+   "id": "aj:5292746",
+   "ts": "2026-12-31T08:45:00+09:00",
+   "model": "openai:openai/gpt-oss-120b"
   },
   {
    "time": "08:15",
